@@ -1,4 +1,8 @@
-# Home
+# General
+
+Home
+
+[Source](https://github.com/Zomuro/ItsSorceryFramework.git)
 
 # SorcerySchema
 
@@ -26,6 +30,8 @@ LearningTracker Classes
 * Progress
 * Tree
 
+LearningTreeNodeDef
+
 # ProgressTracker
 
 ProgressTrackerDef
@@ -42,3 +48,7 @@ EXPTags
 * DuringJob
 * OnKill
 * UseItem
+
+# Sorceries
+
+SorceryDef

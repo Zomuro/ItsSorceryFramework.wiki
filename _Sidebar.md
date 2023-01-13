@@ -1,6 +1,6 @@
 # General
 
-Home
+[Home](https://github.com/Zomuro/ItsSorceryFramework/wiki)
 
 [Source](https://github.com/Zomuro/ItsSorceryFramework.git)
 

@@ -9,3 +9,12 @@ The framework enables magic systems to be somewhat modular, using three core com
 * A **EnergyTracker**, which handles the energy portion of a magic system. Changing this alters how the **SorcerySchema** handles energy: the rate it is regained over time, the limitations it has on casting abilities, and even the method to regain it.
 * A list of **LearningTrackers**, which handles the question “How will a pawn learn **Sorceries** and other magical components of a system?” This can emulate aspects such as purchasing passives to differing magic types and even proficiency.
 * A **ProgressTracker**, which is used for magic system progression. When you think of experience, stat gains on leveling up, etc., you want a **ProgressTracker**.
+
+## In-Game Appearance
+
+Pawns do not start with magic systems, but can begin to learn them. When they pick up their first **SorcerySchema**, they will have a "Schema" interactive tab. Clicking on this will show all the magic systems a pawns has, which can be looked through via a "page" system.
+
+This ITab will allow players to see all their magic systems and their energy levels. If a player is curious about some of the stats of their magic system, they can always click on the information button.
+
+
+What if they want a summary of the magic system, or if they want to view the swanky abilities/passives they can gain? Never fear, the **LearningTracker** button is here!

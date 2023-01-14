@@ -13,7 +13,7 @@ SorcerySchemaDef
 EnergyTrackerDef
 
 EnergyTracker Classes
-* [EnergyTracker_RPG](https://github.com/Zomuro/ItsSorceryFramework/wiki/EnergyTracker_RPG)
+* [RPG](https://github.com/Zomuro/ItsSorceryFramework/wiki/EnergyTracker_RPG)
 * RPG_Turnbased
 * Inverted
 * Inverted_Turnbased

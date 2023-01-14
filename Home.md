@@ -10,6 +10,8 @@ The framework enables magic systems to be somewhat modular, using three core com
 * A list of **LearningTrackers**, which handles the question “How will a pawn learn **Sorceries** and other magical components of a system?” This can emulate aspects such as purchasing passives to differing magic types and even proficiency.
 * A **ProgressTracker**, which is used for magic system progression. When you think of experience, stat gains on leveling up, etc., you want a **ProgressTracker**.
 
+These modular magic systems are then stored in a List within a pawn's **Pawn_SorcerySchemaTracker**, which is linked to a special comp present in all pawns.
+
 ## In-Game Appearance
 
 Pawns do not start with magic systems, but can begin to learn them. When they pick up their first **SorcerySchema**, they will have a "Schema" interactive tab. Clicking on this will show all the magic systems a pawns has, which can be looked through via a "page" system.

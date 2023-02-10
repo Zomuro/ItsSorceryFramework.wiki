@@ -2,6 +2,7 @@
 <i>It’s like one of my Japanese <s>animes</s> RPGs…</i>
 </p>
 
+## Summary
 I’ve termed this **EnergyTracker_RPG** for the following reasons:
 * There’s a clear limit on the maximum amount of energy (or mana) usable to cast spells and/or skills.
 * Utilizing spells and/or skills consumes mana, reducing energy.
@@ -18,3 +19,5 @@ The setup involves the following key values:
 * Overload loss factor - multiplier on how quickly energy in the overload region is lost.
 
 When a pawn uses an ability, energy will decrease (i.e. from 40 to 30).
+
+## XML

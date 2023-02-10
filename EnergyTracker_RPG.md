@@ -1,4 +1,3 @@
-# EnergyTracker_RPG
 <p align="center">
 <i>It’s like one of my Japanese <s>animes</s> RPGs…</i>
 </p>

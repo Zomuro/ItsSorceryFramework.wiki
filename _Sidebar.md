@@ -6,7 +6,7 @@
 
 # SorcerySchema
 
-SorcerySchemaDef
+[SorcerySchemaDef](https://github.com/Zomuro/ItsSorceryFramework/wiki/SorcerySchemaDef)
 
 # EnergyTracker
 

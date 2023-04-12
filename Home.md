@@ -1,4 +1,4 @@
-# It's Sorcery!
+# It's Sorcery
 
 This framework provides the building blocks for modders to define their magic systems in XML, as well as allow them expand upon the framework for custom magic systems via C#.
 

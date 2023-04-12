@@ -32,7 +32,6 @@ The framework enables magic systems to be somewhat modular, using three core com
 			<li>EnergyTrackerConsumableTest</li>
 			<li>EnergyTrackerVancianTest</li>
 		</energyTrackerDefs>
-		<!--<energyTrackerDef>EnergyTrackerRPG_Test</energyTrackerDef>-->
 		<learningTrackerDefs>
 			<li>LearningTrackerProgress_Test</li>
 			<li>LearningTrackerTree_Test</li>

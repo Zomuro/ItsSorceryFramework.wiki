@@ -20,27 +20,6 @@ The framework enables magic systems to be somewhat modular, using three core com
 * A list of **LearningTrackers**, which handles the question “How will a pawn learn **Sorceries** and other magical components of a system?” This can emulate aspects such as purchasing passives to differing magic types and even proficiency.
 * A **ProgressTracker**, which is used for magic system progression. When you think of experience, stat gains on leveling up, etc., you want a **ProgressTracker**.
 
-```XML Property List
-	<ItsSorceryFramework.SorcerySchemaDef ParentName = "SorcerySchemaBase">
-		<defName>SorcerySchema_Base</defName>
-		<label>Logos Experimentia</label>
-		<description>A magic system meant to do magic things magically or something- no wait, logically.</description>
-	
-		<energyTrackerDefs>
-			<li>EnergyTrackerRPG_Test</li>
-			<li>EnergyTrackerRPGTurnBasedTest</li>
-			<li>EnergyTrackerConsumableTest</li>
-			<li>EnergyTrackerVancianTest</li>
-		</energyTrackerDefs>
-		<learningTrackerDefs>
-			<li>LearningTrackerProgress_Test</li>
-			<li>LearningTrackerTree_Test</li>
-		</learningTrackerDefs>
-		<progressTrackerDef>ProgressTrackerRPG_Test</progressTrackerDef>
-	</ItsSorceryFramework.SorcerySchemaDef>
-```
-_Example 1: Sample SorcerySchema (see the example mod)._
-
 These modular magic systems are then stored in a List within a pawn's **Pawn_SorcerySchemaTracker**, which is linked to a special comp present in all pawns.
 
 ## In-Game Appearance

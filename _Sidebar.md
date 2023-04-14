@@ -17,7 +17,7 @@ EnergyTrackerDef
 EnergyTracker Classes
 * [RPG](https://github.com/Zomuro/ItsSorceryFramework/wiki/EnergyTracker_RPG)
 * RPG_Turnbased
-* Inverted
+* [Inverted](https://github.com/Zomuro/ItsSorceryFramework/wiki/EnergyTracker_Inverted)
 * Inverted_Turnbased
 * Vancian
 * Vancian_Lifetime

@@ -42,3 +42,4 @@ When a pawn uses an ability, energy will increase (i.e. from 30 to 40).
 	</ItsSorceryFramework.EnergyTrackerDef>
 </Defs>
 ```
+_Example 1: EnergyTrackerDef of Coomsumerism's EnergyTracker_Inverted._

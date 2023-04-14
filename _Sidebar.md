@@ -12,6 +12,8 @@ ITab_Schema
 
 # EnergyTracker
 
+Examples
+
 EnergyTrackerDef
 
 EnergyTracker Classes

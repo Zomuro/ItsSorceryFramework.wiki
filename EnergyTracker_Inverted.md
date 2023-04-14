@@ -15,6 +15,7 @@ The setup involves the following key values that need to be defined in some form
 
 When a pawn uses an ability, energy will increase (i.e. from 30 to 40).
 
+## Examples
 
 ```XML
 <Defs>

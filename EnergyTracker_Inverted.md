@@ -11,15 +11,8 @@ The setup involves the following key values that need to be defined in some form
 * **energyMaxStatDef** - StatDef that defines the normal maximum amount of energy a pawn can carry.
 * **energyMinStatDef** - StatDef that defines the minimum amount of energy a pawn can carry.
 * **energyRecoveryStatDef** - StatDef that defines how much energy changes every second.
+* **overBarRecoveryFactor** - float value modifying the recovery rate when the pawn is in an "overloading" state energywise. By default this value is 1.
 
-
-* Overmax energy - the maximum heat a pawn can contain normally.
-* Max energy - the maximum heat a pawn can contain normally.
-* Min energy - the minimum possible heat a pawn can have.
-* Energy recovery rate- the rate at which a pawn decreases their heat per second normally before reaching 0.
-* Energy cost factor - a multiplier on how much energy abilities cost.
-* Overload limit factor- the proportion of the maxEnergy a pawn’s energy can go past the maxEnergy (i.e. a 100 max energy pawn with a 0.5 pastLimitProp would have a maximum overcharged energy of 150).
-* Overload loss factor - multiplier on how quickly energy in the overload region is lost.
 When a pawn uses an ability, energy will increase (i.e. from 30 to 40).
 
 

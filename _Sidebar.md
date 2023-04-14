@@ -22,7 +22,7 @@ EnergyTracker Classes
 * Vancian
 * Vancian_Lifetime
 * Cooldown
-* Consumable
+* [Consumable](https://github.com/Zomuro/ItsSorceryFramework/wiki/EnergyTracker_Consumable)
 
 # LearningTracker
 

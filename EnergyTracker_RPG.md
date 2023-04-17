@@ -20,4 +20,21 @@ The setup involves the following key values:
 
 When a pawn uses an ability, energy will decrease (i.e. from 40 to 30).
 
-## XML
+## Example(s)
+```XML
+<Defs>
+	<ItsSorceryFramework.EnergyTrackerDef ParentName = "EnergyTrackerBaseRPG">
+		<energyTrackerClass>ItsSorceryFramework.EnergyTracker_RPG</energyTrackerClass>
+		<defName>ISFE_RPG_Logos</defName>
+		<label>brainpower</label>
+		
+		<energyUnitStatDef>ISFE_Brainpower</energyUnitStatDef>
+		<energyMaxStatDef>MaxEnergy_ItsSorcery</energyMaxStatDef>
+		<energyMinStatDef>MinEnergy_ItsSorcery</energyMinStatDef>
+		<energyRecoveryStatDef>EnergyRecovery_ItsSorcery</energyRecoveryStatDef>
+		
+		<energyLabelKey>ISFE_RPG_Logos_Unit</energyLabelKey>
+	</ItsSorceryFramework.EnergyTrackerDef>
+</Defs>
+```
+_Example 1: Sample code for EnergyTracker_

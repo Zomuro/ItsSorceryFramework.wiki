@@ -21,7 +21,6 @@ EnergyTracker Classes
 * Inverted_Turnbased
 * Vancian
 * Vancian_Lifetime
-* Cooldown
 * [Consumable](https://github.com/Zomuro/ItsSorceryFramework/wiki/EnergyTracker_Consumable)
 
 # LearningTracker

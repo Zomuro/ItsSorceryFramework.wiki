@@ -15,16 +15,20 @@ Used to define the type of **EnergyTracker** the **EnergyTrackerDef** will creat
 
 A translation key that will be used to correctly display the "energy" used by the system in the ITab and info button.
 
+By default, the key is "ISF_EnergyTrackerUnitLabel".
+
 ```XML
-<ISFE_InvertedTurnBased_SinExorcism_Unit>sin</ISFE_InvertedTurnBased_SinExorcism_Unit>
+<ISF_EnergyTrackerUnitLabel>energy</ISF_EnergyTrackerUnitLabel>
 ```
 
 #### energyDescKey
 
 A translation key that will be used to correctly display the description of the energy used by the system in the info button.
 
+By default, the key is "ISF_EnergyStatDesc".
+
 ```XML
-<ISFE_InvertedTurnBased_SinExorcism_UnitDesc>The amount of sin a pawn incurrs when using a technique.</ISFE_InvertedTurnBased_SinExorcism_UnitDesc>
+<ISF_EnergyStatDesc>The resource that pawns require to cast sorceries, upon which it is depleted (or in rare cases, gained).</ISF_EnergyStatDesc>
 ```
 
 #### energyUnitStatDef
@@ -66,8 +70,13 @@ HediffDef that defines what happens to the caster if they either goe in a overlo
 #### disableReasonKey
 Translated key used to explain to players why they can't cast a **Sorcery**, if it is because of the **EnergyTracker**.
 
+By default, the key default depends on the **EnergyTracker** class.
+
 ```XML
-<ISFE_DisableReason_SinExorcismInvertedTurnBased>{0} will be contaminated with sin.</ISFE_DisableReason_SinExorcismInvertedTurnBased>
+<ISF_CommandDisableReasonBase>{0} does not possess enough energy to cast this.</ISF_CommandDisableReasonBase>
+<ISF_CommandDisableReasonInvert>{0} will start overloading to cast this.</ISF_CommandDisableReasonInvert>
+<ISF_CommandDisableReasonVancian>{0} has no more casts of this.</ISF_CommandDisableReasonVancian>
+
 ```
 
 ## Turn-Based Specific

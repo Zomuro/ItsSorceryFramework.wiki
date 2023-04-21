@@ -14,7 +14,7 @@ ITab_Schema
 
 # EnergyTracker
 
-EnergyTrackerDef
+[EnergyTrackerDef](https://github.com/Zomuro/ItsSorceryFramework/wiki/EnergyTrackerDef)
 
 EnergyTracker Classes
 * [RPG](https://github.com/Zomuro/ItsSorceryFramework/wiki/EnergyTracker_RPG)

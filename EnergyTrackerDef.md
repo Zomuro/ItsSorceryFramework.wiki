@@ -1,8 +1,7 @@
 ## Summary
 The **EnergyTrackerDef** is used to define how abilities "cost" something to cast. To aid in this, there are a variety of fields used. Below is a quick summary of all the fields- the most relevant fields for each type of **EnergyTracker** will be outlined in their specific classes.
 
-## Fields
-### General
+## General
 #### energyTrackerClass
 Used to define the type of **EnergyTracker** the **EnergyTrackerDef** will create. There are seven base classes (see below), but a custom **EnergyTracker** class can also be used.
 
@@ -16,9 +15,17 @@ Used to define the type of **EnergyTracker** the **EnergyTrackerDef** will creat
 
 A translation key that will be used to correctly display the "energy" used by the system in the ITab and info button.
 
+```XML
+<ISFE_InvertedTurnBased_SinExorcism_Unit>sin</ISFE_InvertedTurnBased_SinExorcism_Unit>
+```
+
 #### energyDescKey
 
 A translation key that will be used to correctly display the description of the energy used by the system in the info button.
+
+```XML
+<ISFE_InvertedTurnBased_SinExorcism_UnitDesc>The amount of sin a pawn incurrs when using a technique.</ISFE_InvertedTurnBased_SinExorcism_UnitDesc>
+```
 
 #### energyUnitStatDef
 
@@ -59,24 +66,75 @@ HediffDef that defines what happens to the caster if they either goe in a overlo
 #### disableReasonKey
 Translated key used to explain to players why they can't cast a **Sorcery**, if it is because of the **EnergyTracker**.
 
+```XML
+<ISFE_DisableReason_SinExorcismInvertedTurnBased>{0} will be contaminated with sin.</ISFE_DisableReason_SinExorcismInvertedTurnBased>
+```
 
-### Turn-Based Specific
-* turnInfoKey
-* turnInfoDescKey
-* turnTicks
+## Turn-Based Specific
+#### turnInfoKey
+Translation key used in the **EnergyTracker's** info button. Contextualizes turnTicks lorewise.
 
-### Refresh Specific
-* refreshNotifKey
-* refreshInfoKey
-* refreshInfoDescKey
-* refreshTicks
+```XML
+<ISF_EnergyTrackerTurnInfo>Turn time (secs)</ISF_EnergyTrackerTurnInfo>
+```
 
-### Vancian Specific
+#### turnInfoDescKey
+Translation key used in the **EnergyTracker's** info button. A description that contextualizes turnTicks lorewise.
+
+```XML
+<ISF_EnergyTrackerTurnInfoDesc>The amount of time a "turn" (the period of time between automatic game pauses when the pawn is drafted) takes in seconds.</ISF_EnergyTrackerTurnInfoDesc>
+```
+
+#### turnTicks
+The amount of time (in ticks) a turn takes. Used in RPGTurnBased and InvertedTurnBased.
+
+```XML
+<turnTicks>180</turnTicks>
+```
+
+## Vancian Specific
+#### refreshNotifKey
+
+```XML
+<ISF_EnergyTrackerVancianRefresh>Refresh casts in: {0}</ISF_EnergyTrackerVancianRefresh>
+```
+
+#### refreshInfoKey
+Translation key used in the **EnergyTracker's** info button. A label that contextualizes refreshTicks lorewise.
+
+```XML
+<ISF_EnergyTrackerRefreshInfo>Refresh time (secs)</ISF_EnergyTrackerRefreshInfo>
+```
+
+#### refreshInfoDescKey
+Translation key used in the **EnergyTracker's** info button. A description that contextualizes refreshTicks lorewise.
+
+```XML
+<ISF_EnergyTrackerRefreshInfoDesc>The amount of time it takes a sorcery schema to refresh various values, often discrete casts, in seconds.</ISF_EnergyTrackerRefreshInfoDesc>
+```
+
+#### refreshTicks
+The amount of time (in ticks) it takes to refresh an **EnergyTracker**. Used in Vancian and VancianLifetime.
+
+```XML
+<refreshTicks>1500</refreshTicks>
+```
+
 #### castFactorStatDef
-* energyMaxCastStatDef
-* castCountKey
+StatDef multiplied with a "cast" price intended for Vancian sorceries.
 
-### Consumable Specific
+
+#### energyMaxCastStatDef
+StatDef used to define the maximum number of times a **Sorcery** can be cast in a Vancian system.
+
+#### castCountKey
+Translation key used in the ITab to show how many total casts left in an VancianLifetime system.
+
+```XML
+<ISF_EnergyTrackerVancianCastsLeft>Casts left: {0}/{1}</ISF_EnergyTrackerVancianCastsLeft>
+```
+
+## Consumable Specific
 #### consumables 
 A list of ThingDefs and their corresponding energy value, defining which items can be consumed and how much energy they give.
 
@@ -92,4 +150,3 @@ A list of ThingDefs and their corresponding energy value, defining which items c
 	</li>
 </consumables>
 ```
-Example: List of consumable items from Coomsumerism.

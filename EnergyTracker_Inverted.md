@@ -7,11 +7,11 @@ For some **SorcerySchema**, it makes more sense for the upper limit of a pawn’
 
 The setup involves the following key values that need to be defined in some form within the **EnergyTrackerDef**:
 
-* **energyOverMaxStatDef** - StatDef that defines the absolute maximum amount of energy a pawn can carry.
-* **energyMaxStatDef** - StatDef that defines the normal maximum amount of energy a pawn can carry.
-* **energyMinStatDef** - StatDef that defines the minimum amount of energy a pawn can carry.
-* **energyRecoveryStatDef** - StatDef that defines how much energy changes every second.
-* **overBarRecoveryFactor** - float value modifying the recovery rate when the pawn is in an "overloading" state energywise. By default this value is 1.
+* **energyOverMaxStatDef**
+* **energyMaxStatDef**
+* **energyMinStatDef** 
+* **energyRecoveryStatDef**
+* **overBarRecoveryFactor**
 
 When a pawn uses an ability, energy will increase (i.e. from 30 to 40).
 

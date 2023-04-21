@@ -83,12 +83,16 @@ By default, the key default depends on the **EnergyTracker** class.
 #### turnInfoKey
 Translation key used in the **EnergyTracker's** info button. Contextualizes turnTicks lorewise.
 
+By default, the key is "ISF_EnergyTrackerTurnInfo".
+
 ```XML
 <ISF_EnergyTrackerTurnInfo>Turn time (secs)</ISF_EnergyTrackerTurnInfo>
 ```
 
 #### turnInfoDescKey
 Translation key used in the **EnergyTracker's** info button. A description that contextualizes turnTicks lorewise.
+
+By default, the key is "ISF_EnergyTrackerTurnInfoDesc".
 
 ```XML
 <ISF_EnergyTrackerTurnInfoDesc>The amount of time a "turn" (the period of time between automatic game pauses when the pawn is drafted) takes in seconds.</ISF_EnergyTrackerTurnInfoDesc>
@@ -97,12 +101,17 @@ Translation key used in the **EnergyTracker's** info button. A description that 
 #### turnTicks
 The amount of time (in ticks) a turn takes. Used in RPGTurnBased and InvertedTurnBased.
 
+By default, turnTicks is 60.
+
 ```XML
 <turnTicks>180</turnTicks>
 ```
 
 ## Vancian Specific
 #### refreshNotifKey
+Translation key used in the ITab to show when casts are refreshed.
+
+By default, the key is "ISF_EnergyTrackerVancianRefresh".
 
 ```XML
 <ISF_EnergyTrackerVancianRefresh>Refresh casts in: {0}</ISF_EnergyTrackerVancianRefresh>
@@ -111,6 +120,8 @@ The amount of time (in ticks) a turn takes. Used in RPGTurnBased and InvertedTur
 #### refreshInfoKey
 Translation key used in the **EnergyTracker's** info button. A label that contextualizes refreshTicks lorewise.
 
+By default, the key is "ISF_EnergyTrackerRefreshInfo".
+
 ```XML
 <ISF_EnergyTrackerRefreshInfo>Refresh time (secs)</ISF_EnergyTrackerRefreshInfo>
 ```
@@ -118,12 +129,16 @@ Translation key used in the **EnergyTracker's** info button. A label that contex
 #### refreshInfoDescKey
 Translation key used in the **EnergyTracker's** info button. A description that contextualizes refreshTicks lorewise.
 
+By default, the key is "ISF_EnergyTrackerRefreshInfoDesc".
+
 ```XML
 <ISF_EnergyTrackerRefreshInfoDesc>The amount of time it takes a sorcery schema to refresh various values, often discrete casts, in seconds.</ISF_EnergyTrackerRefreshInfoDesc>
 ```
 
 #### refreshTicks
 The amount of time (in ticks) it takes to refresh an **EnergyTracker**. Used in Vancian and VancianLifetime.
+
+By default, refreshTicks is 60000.
 
 ```XML
 <refreshTicks>1500</refreshTicks>
@@ -138,6 +153,8 @@ StatDef used to define the maximum number of times a **Sorcery** can be cast in 
 
 #### castCountKey
 Translation key used in the ITab to show how many total casts left in an VancianLifetime system.
+
+By default, the key is "ISF_EnergyTrackerVancianCastsLeft".
 
 ```XML
 <ISF_EnergyTrackerVancianCastsLeft>Casts left: {0}/{1}</ISF_EnergyTrackerVancianCastsLeft>

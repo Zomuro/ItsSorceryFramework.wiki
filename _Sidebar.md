@@ -10,8 +10,6 @@
 
 [SorcerySchemaDef](https://github.com/Zomuro/ItsSorceryFramework/wiki/SorcerySchemaDef)
 
-ITab_Schema
-
 # EnergyTracker
 
 [EnergyTrackerDef](https://github.com/Zomuro/ItsSorceryFramework/wiki/EnergyTrackerDef)

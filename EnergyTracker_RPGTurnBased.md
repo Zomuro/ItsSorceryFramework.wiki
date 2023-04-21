@@ -7,13 +7,12 @@
 This version of the RPG EnergyTracker class causes energy / mana to regenerate in intervals. If a pawn with a SorcerySchema that uses a RPGTurnBased EnergySchema is both selected and drafted, the game pauses each time the pawn gains energy. Doing so simulates “turns” in a real-time colony simulator game.
 
 The setup involves the following key values:
-* Max energy - the maximum energy a pawn can normally have to cast spells.
-* Min energy - the minimum possible energy a pawn can have.
-* Energy recovery rate - the rate at which a pawn recharges energy for each turn.
-* Energy cost factor - a multiplier on how much energy abilities cost.
-* Overload limit factor- the proportion of the maxEnergy a pawn’s energy can go past the maxEnergy (i.e. a 100 max energy pawn with a 0.5 pastLimitProp would have a maximum overcharged energy of 150).
-* Overload loss factor - multiplier on how quickly energy in the overload region is lost.
-* Turn ticks - the amount of time (in ticks) a turn takes.
+
+* **energyMaxStatDef**
+* **energyMinStatDef**
+* **energyRecoveryStatDef**
+* **underBarRecoveryFactor**
+* **turnTicks**
 
 When a pawn uses an ability, energy will decrease (i.e. from 40 to 30).
 

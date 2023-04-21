@@ -35,4 +35,3 @@ When a pawn uses an ability, energy will decrease (i.e. from 40 to 30).
 	</ItsSorceryFramework.EnergyTrackerDef>
 </Defs>
 ```
-_Example 1: Sample code for EnergyTracker_

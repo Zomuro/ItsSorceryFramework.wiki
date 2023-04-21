@@ -4,6 +4,8 @@
 
 [Source](https://github.com/Zomuro/ItsSorceryFramework.git)
 
+[Example](https://github.com/Zomuro/ItsSorceryExample.git)
+
 # SorcerySchema
 
 [SorcerySchemaDef](https://github.com/Zomuro/ItsSorceryFramework/wiki/SorcerySchemaDef)

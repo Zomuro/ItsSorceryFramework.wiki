@@ -11,12 +11,10 @@ I’ve termed this **EnergyTracker_RPG** for the following reasons:
 It also supports the ability for a pawn’s energy to go below 0 or above the maximum energy. Option one there is intended to be akin to “breaking limits”- a last resort. In comparison, option two refers to a sort of energy overload- this idea was borrowed from TF2’s overheal.
 
 The setup involves the following key values:
-* Max energy - the maximum energy a pawn can normally have to cast spells.
-* Min energy - the minimum possible energy a pawn can have.
-* Energy recovery rate- the rate at which a pawn recharges energy per second.
-* Energy cost factor - a multiplier on how much energy abilities cost.
-* Overload limit factor- the proportion of the maxEnergy a pawn’s energy can go past the maxEnergy (i.e. a 100 max energy pawn with a 0.5 pastLimitProp would have a maximum overcharged energy of 150).
-* Overload loss factor - multiplier on how quickly energy in the overload region is lost.
+* **energyMaxStatDef**
+* **energyMinStatDef**
+* **energyRecoveryStatDef**
+* **underBarRecoveryFactor**
 
 When a pawn uses an ability, energy will decrease (i.e. from 40 to 30).
 

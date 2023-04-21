@@ -28,7 +28,7 @@ EnergyTracker Classes
 [LearningTrackerDef](https://github.com/Zomuro/ItsSorceryFramework/wiki/LearningTrackerDef)
 
 LearningTracker Classes
-* Progress
+* [Progress](https://github.com/Zomuro/ItsSorceryFramework/wiki/LearningTracker_Progress)
 * Tree
 
 LearningTreeNodeDef

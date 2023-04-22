@@ -63,6 +63,8 @@ List of **ProgressLevelLabels** (a level and a string) to define custom labels a
 #### levelFactors
 List of **ProgressLevelModifier** to define what bonuses a pawn gains from a magic system. The levelFactor with the highest level that evenly divides the next level is used to determine the bonus when leveling up. 
 
+If the next level is 5 and you have two levelFactors, one with level 1 and the other at level 5, the levelFactor with level 5 will be used. At level 6, the levelFactor with level 1 will be used.
+
 See the page on **ProgressLevelModifier** for more specifics.
 
 ```XML

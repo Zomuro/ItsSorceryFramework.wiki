@@ -49,7 +49,7 @@ By default this value is 1.1.
 Unused.
 
 #### levelLabels
-List of ProgressLevelLabels (a level and a string) to define custom labels at particular level brackets.
+List of **ProgressLevelLabels** (a level and a string) to define custom labels at particular level brackets.
 
 ```XML
 <levelLabels>
@@ -61,20 +61,161 @@ List of ProgressLevelLabels (a level and a string) to define custom labels at pa
 ```
 
 #### levelFactors
+List of **ProgressLevelModifier** to define what bonuses a pawn gains from a magic system. The levelFactor with the highest level that evenly divides the next level is used to determine the bonus when leveling up. 
+
+See the page on **ProgressLevelModifier** for more specifics.
+
+```XML
+<levelFactors>
+	<li>
+		<level>5</level>
+		<capMods>
+			<li>
+				<capacity>Manipulation</capacity>
+				<offset>0.2</offset>
+			</li>
+		</capMods>
+		<statOffsets>
+			<PsychicSensitivity>1</PsychicSensitivity>
+		</statOffsets>
+	</li>
+</levelFactors>
+```
 
 #### levelSpecifics
+List of **ProgressLevelModifier** to define what bonuses a pawn gains from a magic system when they reach a particular level. 
+
+See the page on **ProgressLevelModifier** for more specifics.
+
+```XML
+<levelSpecifics>
+	<li>
+		<level>10</level>
+		<capMods>
+			<li>
+				<capacity>Consciousness</capacity>
+				<offset>0.5</offset>
+			</li>
+		</capMods>
+	</li>
+	<li>
+		<level>20</level>
+		<capMods>
+			<li>
+				<capacity>Consciousness</capacity>
+				<offset>1</offset>
+			</li>
+		</capMods>
+	</li>
+</levelSpecifics>
+```
 
 #### expTags
+List of **ProgressEXPTagDefs** that defines how a pawn can level up through the **ProgressTracker**. The base classes are as below:
 
+<div align="center">
+
+| CastEnergyCost | DuringJob | OnDamage | OnDamaged | OnKill | OnSkillEXP | Passive | UseItem |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+</div>
+
+```XML
+<expTags>
+	<li>ISFE_Logos_EXPTag_CastEnergyCost</li>
+	<li>ISFE_Logos_EXPTag_OnDamage</li>
+	<li>ISFE_Logos_EXPTag_OnDamaged</li>
+	<li>ISFE_Logos_EXPTag_OnSkillEXP</li>
+</expTags>
+```
 
 ## Example
 ```XML
 <Defs>
-	<ItsSorceryFramework.LearningTrackerDef ParentName = "LearningTrackerProgress">
-		<learningTrackerClass>ItsSorceryFramework.LearningTracker_Progress</learningTrackerClass>
-		<defName>ISFE_LearningTrackerProgress_Sin</defName>
-		<label>sin summary</label>
-		<bgPath>UI/LearningTracker/SinExorcism</bgPath>
-	</ItsSorceryFramework.LearningTrackerDef>
+	<ItsSorceryFramework.ProgressTrackerDef ParentName = "ProgressTrackerBase">
+		<progressTrackerClass>ItsSorceryFramework.ProgressTracker_RPG</progressTrackerClass>
+		<defName>ISFE_ProgressTrackerRPG_Logos</defName>
+		<label>Logic System</label>
+		
+		<progressHediff>ISFE_ProgressTrackerRPG_Hediff_Logos</progressHediff>
+		<levelFactors>
+			<li>
+				<level>1</level>
+				<capMods>
+					<li>
+						<capacity>Consciousness</capacity>
+						<offset>0.1</offset>
+					</li>
+				</capMods>
+			</li>
+			<li>
+				<level>3</level>
+				<capMods>
+					<li>
+						<capacity>Consciousness</capacity>
+						<offset>0.2</offset>
+					</li>
+				</capMods>
+			</li>
+			<li>
+				<level>5</level>
+				<statOffsets>
+					<MoveSpeed>0.5</MoveSpeed>
+				</statOffsets>
+				<capMods>
+					<li>
+						<capacity>Consciousness</capacity>
+						<offset>0.3</offset>
+					</li>
+				</capMods>
+			</li>
+		</levelFactors>
+		<levelSpecifics>
+			<li>
+				<level>10</level>
+				<capMods>
+					<li>
+						<capacity>Consciousness</capacity>
+						<offset>0.5</offset>
+					</li>
+				</capMods>
+			</li>
+			<li>
+				<level>20</level>
+				<capMods>
+					<li>
+						<capacity>Consciousness</capacity>
+						<offset>1</offset>
+					</li>
+				</capMods>
+			</li>
+		</levelSpecifics>
+		<levelLabels>
+			<li><level>1</level><label>initiate</label></li>
+			<li><level>5</level><label>seeker</label></li>		
+			<li><level>10</level><label>adjunct</label></li>
+			<li><level>15</level><label>professor</label></li>
+			<li><level>20</level><label>emeritus</label></li>
+		</levelLabels>
+		<expTags>
+			<li>ISFE_Logos_EXPTag_CastEnergyCost</li>
+			<li>ISFE_Logos_EXPTag_OnDamage</li>
+			<li>ISFE_Logos_EXPTag_OnDamaged</li>
+			<li>ISFE_Logos_EXPTag_OnSkillEXP</li>
+		</expTags>
+	</ItsSorceryFramework.ProgressTrackerDef>
+	
+	<HediffDef ParentName="ProgressTrackerHediffBase"> 
+		<defName>ISFE_ProgressTrackerRPG_Hediff_Logos</defName>
+		<hediffClass>ItsSorceryFramework.Hediff_ProgressLevel</hediffClass>
+		<label>Logic Gate</label>
+		<defaultLabelColor>(0.8,0.8,0.8)</defaultLabelColor> <!-- gray color -->
+		<description>The gate to a user's knowledge, where all that can and must be known passes through. Abandon your irrationality here, for only pure truth may pass... and only truth may be transmuted into power.</description>
+		<initialSeverity>1</initialSeverity> <!-- Severity is bound to level of implant -->
+		<minSeverity>0</minSeverity>
+		<maxSeverity>20</maxSeverity>
+		<countsAsAddedPartOrImplant>false</countsAsAddedPartOrImplant>
+		<stages>	
+		</stages>
+	</HediffDef>
 </Defs>
 ```

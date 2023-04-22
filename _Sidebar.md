@@ -6,6 +6,8 @@
 
 [Example](https://github.com/Zomuro/ItsSorceryExample.git)
 
+Credits
+
 # SorcerySchema :scroll:
 
 [SorcerySchemaDef](https://github.com/Zomuro/ItsSorceryFramework/wiki/SorcerySchemaDef)

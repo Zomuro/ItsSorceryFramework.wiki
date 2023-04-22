@@ -31,7 +31,7 @@ LearningTracker Classes
 * [Progress](https://github.com/Zomuro/ItsSorceryFramework/wiki/LearningTracker_Progress)
 * [Tree](https://github.com/Zomuro/ItsSorceryFramework/wiki/LearningTracker_Tree)
 
-LearningTreeNodeDef
+[LearningTreeNodeDef](https://github.com/Zomuro/ItsSorceryFramework/wiki/LearningTreeNodeDef)
 
 # ProgressTracker
 

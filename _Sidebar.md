@@ -6,7 +6,7 @@
 
 [Example](https://github.com/Zomuro/ItsSorceryExample.git)
 
-Credits
+[Credits](https://github.com/Zomuro/ItsSorceryFramework/wiki/Credits)
 
 # SorcerySchema :scroll:
 

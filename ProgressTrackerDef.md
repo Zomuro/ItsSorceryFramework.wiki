@@ -11,6 +11,24 @@ Used to set the type of **PearningTracker** the def defines. Currently, this is 
 #### progressHediff
 HediffDef of the Hediff linked to the **SorcerySchema**. The stat and capability modifiers are applied to this Hediff, and it serves as a way to quickly view the magic system AND the progress to the next level.
 
+Additionally, the HediffDef defines the starting level of the magic system, the minimum level, and the maximum level. The hediff class should also be of **ItsSorceryFramework.Hediff_ProgressLevel**.
+
+```XML
+<HediffDef ParentName="ProgressTrackerHediffBase"> 
+	<defName>ISFE_ProgressTrackerRPG_Hediff_Logos</defName>
+	<hediffClass>ItsSorceryFramework.Hediff_ProgressLevel</hediffClass>
+	<label>Logic Gate</label>
+	<defaultLabelColor>(0.8,0.8,0.8)</defaultLabelColor> <!-- gray color -->
+	<description>The gate to a user's knowledge, where all that can and must be known passes through. 
+		Abandon your irrationality here, for only pure truth may pass... and only truth may be transmuted into power.</description>
+	<initialSeverity>1</initialSeverity> <!-- Severity is bound to level of implant -->
+	<minSeverity>0</minSeverity>
+	<maxSeverity>20</maxSeverity>
+	<countsAsAddedPartOrImplant>false</countsAsAddedPartOrImplant>
+	<stages/>
+</HediffDef>
+```
+
 #### progressLevelUpKey
 Translated key, used as the label for the notification letter. By default, this key is "ISF_LevelUp".
 

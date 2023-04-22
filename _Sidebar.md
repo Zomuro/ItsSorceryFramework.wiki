@@ -1,4 +1,4 @@
-# General
+# General :mag:
 
 [Home](https://github.com/Zomuro/ItsSorceryFramework/wiki)
 
@@ -6,11 +6,11 @@
 
 [Example](https://github.com/Zomuro/ItsSorceryExample.git)
 
-# SorcerySchema
+# SorcerySchema :scroll:
 
 [SorcerySchemaDef](https://github.com/Zomuro/ItsSorceryFramework/wiki/SorcerySchemaDef)
 
-# EnergyTracker
+# EnergyTracker :battery:
 
 [EnergyTrackerDef](https://github.com/Zomuro/ItsSorceryFramework/wiki/EnergyTrackerDef)
 
@@ -23,7 +23,7 @@ EnergyTracker Classes
 * [Vancian_Lifetime](https://github.com/Zomuro/ItsSorceryFramework/wiki/EnergyTracker_VancianLifetime)
 * [Consumable](https://github.com/Zomuro/ItsSorceryFramework/wiki/EnergyTracker_Consumable)
 
-# LearningTracker
+# LearningTracker :books:
 
 [LearningTrackerDef](https://github.com/Zomuro/ItsSorceryFramework/wiki/LearningTrackerDef)
 
@@ -33,7 +33,7 @@ LearningTracker Classes
 
 [LearningTreeNodeDef](https://github.com/Zomuro/ItsSorceryFramework/wiki/LearningTreeNodeDef)
 
-# ProgressTracker
+# ProgressTracker :bar_chart:
 
 [ProgressTrackerDef](https://github.com/Zomuro/ItsSorceryFramework/wiki/ProgressTrackerDef)
 
@@ -50,6 +50,6 @@ EXPTags
 * OnKill
 * UseItem
 
-# Sorceries
+# Sorceries :fire:
 
 SorceryDef

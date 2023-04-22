@@ -1,6 +1,10 @@
-# It's Sorcery!
+# Introduction
 
-This framework provides the building blocks for modders to define their magic systems in XML, as well as allow them expand upon the framework for custom magic systems via C#.
+**It's Sorcery!** is a framework that provides the building blocks for modders to define their magic systems in XML. It also provides a foundation for them to expand upon the framework, making custom magic systems via C#.
+
+This wiki is intended to guide new users through the basics of the framework by showcasing the XML required to build a full magic system (**SorcerySchema**). It is broken down into various sections to provide a baseline understanding of the system, and has examples on how to code it properly.
+
+For users that want to see how this framework can be used in an example mod, [look no further](https://github.com/Zomuro/ItsSorceryExample).
 
 ## Core Components
 
@@ -11,8 +15,6 @@ This framework provides the building blocks for modders to define their magic sy
 		<progressTrackerDef/>
 	</ItsSorceryFramework.SorcerySchemaDef>
 ```
-
-_Example 1: SorcerySchema Base._
 
 The framework enables magic systems to be somewhat modular, using three core components that define every **SorcerySchema**.
 
@@ -27,6 +29,5 @@ These modular magic systems are then stored in a List within a pawn's **Pawn_Sor
 Pawns do not start with magic systems, but can begin to learn them. When they pick up their first **SorcerySchema**, they will have a "Schema" interactive tab. Clicking on this will show all the magic systems a pawns has, which can be looked through via a "page" system.
 
 This ITab will allow players to see all their magic systems and their energy levels. If a player is curious about some of the stats of their magic system, they can always click on the information button.
-
 
 What if they want a summary of the magic system, or if they want to view the swanky abilities/passives they can gain? Never fear, the **LearningTracker** button is here!

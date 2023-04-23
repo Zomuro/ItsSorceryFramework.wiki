@@ -42,7 +42,7 @@ LearningTracker Classes
 [ProgressLevelModifier](https://github.com/Zomuro/ItsSorceryFramework/wiki/ProgressLevelModifier)
 
 ProgressTracker Classes
-* RPG
+* [RPG](https://github.com/Zomuro/ItsSorceryFramework/wiki/ProgressTracker_RPG)
 
 EXPTags
 * CastEnergyCost

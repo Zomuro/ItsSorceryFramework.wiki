@@ -3,7 +3,7 @@ This worker, when attacked to a tag, allows **ProgressTrackers** to gain EXP whe
 
 The experience gained is calculated by: EXP = skill experience * expFactor.
 
-If the **ProgressEXPTagDef's damageDefs** is empty, all skill exp provide experience. Otherwise, only the skills defined in the tag provide experience.
+If the **ProgressEXPTagDef's skillDefs** is empty, all skill exp provide experience. Otherwise, only the skills defined in the tag provide experience.
 
 ## Example
 ```XML

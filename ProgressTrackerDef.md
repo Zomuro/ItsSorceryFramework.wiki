@@ -131,7 +131,7 @@ See the page on **ProgressLevelModifier** for more specifics.
 ```
 
 #### expTags
-List of **ProgressEXPTagDefs** that defines how a pawn can level up through the **ProgressTracker**. The base classes are as below:
+List of **ProgressEXPTagDefs** that defines how a pawn can level up through the **ProgressTracker**. The base worker classes are as below:
 
 <div align="center">
 

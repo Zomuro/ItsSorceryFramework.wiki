@@ -50,8 +50,8 @@ ProgressEXPWorker Classes
 * [CastEnergyCost](ProgressEXPWorker_CastEnergyCost)
 * [OnDamage](ProgressEXPWorker_OnDamage)
 * [OnDamaged](ProgressEXPWorker_OnDamaged)
-* [OnSkillEXP](https://github.com/Zomuro/ItsSorceryFramework/wiki/ProgressEXPWorker_OnSkillEXP)
-* Passive
+* [OnSkillEXP](ProgressEXPWorker_OnSkillEXP)
+* [Passive](ProgressEXPWorker_Passive)
 * DuringJob
 * OnKill
 * UseItem

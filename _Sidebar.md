@@ -53,7 +53,7 @@ ProgressEXPWorker Classes
 * [OnSkillEXP](ProgressEXPWorker_OnSkillEXP)
 * [Passive](ProgressEXPWorker_Passive)
 * [DuringJob](ProgressEXPWorker_DuringJob)
-* OnKill
+* [OnKill](ProgressEXPWorker_OnKill)
 * UseItem
 
 # Sorceries :fire:

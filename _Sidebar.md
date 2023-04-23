@@ -44,7 +44,7 @@ LearningTracker Classes
 ProgressTracker Classes
 * [RPG](https://github.com/Zomuro/ItsSorceryFramework/wiki/ProgressTracker_RPG)
 
-ProgressEXPTagDef
+[ProgressEXPTagDef](ProgressEXPTagDef)
 
 ProgressEXPWorkers
 * CastEnergyCost

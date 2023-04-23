@@ -52,7 +52,7 @@ ProgressEXPWorker Classes
 * [OnDamaged](ProgressEXPWorker_OnDamaged)
 * [OnSkillEXP](ProgressEXPWorker_OnSkillEXP)
 * [Passive](ProgressEXPWorker_Passive)
-* DuringJob
+* [DuringJob](ProgressEXPWorker_DuringJob)
 * OnKill
 * UseItem
 

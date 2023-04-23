@@ -46,7 +46,7 @@ ProgressTracker Classes
 
 ProgressEXPTagDef
 
-EXPTags
+ProgressEXPWorkers
 * CastEnergyCost
 * OnDamage
 * OnDamaged

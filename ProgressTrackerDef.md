@@ -11,7 +11,7 @@ Used to set the type of **ProgressTracker** the def defines. Currently, this is 
 #### progressHediff
 HediffDef of the Hediff linked to the **SorcerySchema**. The stat and capability modifiers are applied to this Hediff, and it serves as a way to quickly view the magic system AND the progress to the next level.
 
-Additionally, the HediffDef defines the starting level of the magic system, the minimum level, and the maximum level. The hediff class should also be of **ItsSorceryFramework.Hediff_ProgressLevel**.
+Additionally, the HediffDef defines the starting level of the magic system, the minimum level, and the maximum level. The hediff class should also be of **Hediff_ProgressLevel**.
 
 ```XML
 <HediffDef ParentName="ProgressTrackerHediffBase"> 

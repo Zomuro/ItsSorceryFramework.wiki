@@ -6,7 +6,7 @@ A **SorcerySchema’s ProgressTracker** handles the question “How will a pawn 
 
 ## General
 #### progressTrackerClass
-Used to set the type of **PearningTracker** the def defines. Currently, this is only the **ProgressTracker_RPG** class.
+Used to set the type of **ProgressTracker** the def defines. Currently, this is only the **ProgressTracker_RPG** class.
 
 #### progressHediff
 HediffDef of the Hediff linked to the **SorcerySchema**. The stat and capability modifiers are applied to this Hediff, and it serves as a way to quickly view the magic system AND the progress to the next level.

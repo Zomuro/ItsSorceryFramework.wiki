@@ -58,4 +58,4 @@ ProgressEXPWorker Classes
 
 # Sorceries :fire:
 
-SorceryDef
+[SorceryDef](SorceryDef)

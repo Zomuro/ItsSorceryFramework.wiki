@@ -48,7 +48,7 @@ ProgressTracker Classes
 
 ProgressEXPWorker Classes
 * [CastEnergyCost](ProgressEXPWorker_CastEnergyCost)
-* OnDamage
+* [OnDamage](ProgressEXPWorker_OnDamage)
 * OnDamaged
 * OnSkillEXP
 * Passive

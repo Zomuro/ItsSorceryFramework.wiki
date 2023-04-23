@@ -1,5 +1,5 @@
 ## Summary
-**ProgressTrackers** with a tag carrying this worker gain experience by dealing damage. The experience gained is defined by:
+**ProgressTrackers** with a tag carrying this worker can gain experience by dealing damage. The experience gained is defined by:
 
 EXP = damage amount * expFactor.
 

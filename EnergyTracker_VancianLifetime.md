@@ -3,7 +3,7 @@
 </p>
 
 ## Summary
-This is intended to be a spin on Vancian magic: the **EnergyTracker **looks at the total number of casts a pawn can do, and limits usage through that upper limit. Casts can be refreshed, as with the Vancian **EnergyTracker**- but it won’t refresh all the casts possible, forcing players to ration **Sorceries **even more carefully.
+This is intended to be a spin on Vancian magic: the **EnergyTracker** looks at the total number of casts a pawn can do, and limits usage through that upper limit. Casts can be refreshed, as with the **Vancian EnergyTracker** - but it won’t refresh all the casts possible, forcing players to ration **Sorceries** even more carefully.
 
 The setup involves the following key values:
 * **energyMaxStatDef**

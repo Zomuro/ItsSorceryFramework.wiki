@@ -39,6 +39,24 @@ List of **LearningTreeNodeDefs** that must be completed before the node itself c
 	</prereqs>
 ```
 
+#### prereqMode
+**LearningNodePrereqMode** used to determine how the prerequisite node system works.
+* All: all prerequisite nodes must be done.
+* Or: only one of the prerequisite nodes must be done.
+* Min: a minimum number of prerequisite nodes must be done.
+
+```XML
+	<prereqMode>All</prereqMode>
+```
+
+#### prereqModeMin
+
+Int used to define how many prerequisite nodes must be completed before allowing the node to be done.
+
+```XML
+	<prereqModeMin>1</prereqModeMin>
+```
+
 #### prereqsResearch
 List of ResearchProjectDefs that must be completed before the node itself can be done.
 
@@ -47,6 +65,24 @@ List of ResearchProjectDefs that must be completed before the node itself can be
 	<prereqsResearch>
 		<li>Brewing</li>
 	</prereqsResearch>
+```
+
+#### prereqResearchMode
+**LearningNodePrereqMode** used to determine how the prerequisite research system works.
+* All: all prerequisite researches must be done.
+* Or: only one of the prerequisite researches must be done.
+* Min: a minimum number of prerequisite researches must be done.
+
+```XML
+	<prereqResearchMode>Or</prereqResearchMode>
+```
+
+#### prereqResearchModeMin
+
+Int used to define how many prerequisite researches must be completed before allowing the node to be done.
+
+```XML
+	<prereqResearchModeMin>1</prereqResearchModeMin>
 ```
 
 #### prereqsHediff

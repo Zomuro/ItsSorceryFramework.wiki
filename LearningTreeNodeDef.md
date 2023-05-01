@@ -84,6 +84,32 @@ Int used to define how many prerequisite researches must be completed before all
 ```XML
 	<prereqResearchModeMin>1</prereqResearchModeMin>
 ```
+#### prereqsStats
+
+List of **NodeStatReqs** that must be completed for node completion. Each **NodeStatReqs** is composed of a list of StatModifiers and a **LearningNodeStatPrereqMode**, which includes the following:
+* Equal
+* NotEqual
+* Lesser
+* LesserEqual
+* Greater
+* GreaterEqual
+
+```XML
+	<prereqsStats>
+		<li>
+			<mode>Greater</mode>
+			<statReqs>
+				<MoveSpeed>3</MoveSpeed>
+			</statReqs>
+		</li>
+		<li>
+			<mode>LesserEqual</mode>
+			<statReqs>
+				<PsychicSensitivity>1.1</PsychicSensitivity>
+			</statReqs>
+		</li>
+	</prereqsStats>
+```
 
 #### prereqsHediff
 List of **NodeHediffProps** that must be completed before the node itself can be done.
@@ -193,12 +219,202 @@ Only the capMod offset currently works.
 ## Example(s)
 ```XML
 <Defs>
+	
+	<!-- Example 1: Logos Experimentia -->
+	<ItsSorceryFramework.LearningTrackerDef ParentName = "LearningTrackerProgress">
+		<learningTrackerClass>ItsSorceryFramework.LearningTracker_Progress</learningTrackerClass>
+		<defName>ISFE_LearningTrackerProgress_Logos</defName>
+		<label>learning progress</label>
+		<bgPath>UI/LearningTracker/Logos</bgPath>
+	</ItsSorceryFramework.LearningTrackerDef>
+	
+	<ItsSorceryFramework.LearningTrackerDef ParentName = "LearningTrackerTree">
+		<learningTrackerClass>ItsSorceryFramework.LearningTracker_Tree</learningTrackerClass>
+		<defName>ISFE_LearningTrackerTree_Logos</defName>
+		<label>First Studies</label>
+	</ItsSorceryFramework.LearningTrackerDef>
+	
+	<ItsSorceryFramework.LearningTrackerDef ParentName = "LearningTrackerTree">
+		<learningTrackerClass>ItsSorceryFramework.LearningTracker_Tree</learningTrackerClass>
+		<defName>ISFE_LearningTrackerTree_Logos_Two</defName>
+		<label>Experimentation</label>
+	</ItsSorceryFramework.LearningTrackerDef>
+	
+	<ItsSorceryFramework.LearningTreeNodeDef ParentName = "LearningTreeNodeBase">
+		<learningTrackerDef>ISFE_LearningTrackerTree_Logos</learningTrackerDef>
+		<defName>ISFE_Node_Logos_BirdBees</defName>
+		<label>Birds and bees</label>
+		<description>The literal basics on being smart.</description>
+		
+		<coordX>0</coordX>
+		<coordY>0</coordY>
+		<pointReq>1</pointReq>
+	</ItsSorceryFramework.LearningTreeNodeDef>
+	
+	<ItsSorceryFramework.LearningTreeNodeDef ParentName = "LearningTreeNodeBase">
+		<learningTrackerDef>ISFE_LearningTrackerTree_Logos</learningTrackerDef>
+		<defName>ISFE_Node_Logos_Mediocrity</defName>
+		<label>Mediocrity</label>
+		<description>Becoming average is incredibly difficult, you know? You need to be better than 50% of all the people in the world, straddling the 100 IQ line.</description>
+		
+		<prereqs>
+			<li>ISFE_Node_Logos_BirdBees</li>
+		</prereqs>
+		<prereqsStats>
+			<li>
+				<mode>LesserEqual</mode>
+				<statReqs>
+					<PsychicSensitivity>1.1</PsychicSensitivity>
+				</statReqs>
+			</li>
+		</prereqsStats>
+		
+		<coordX>1</coordX>
+		<coordY>0</coordY>
+		<pointReq>1</pointReq>
+	</ItsSorceryFramework.LearningTreeNodeDef>
+	
+	<ItsSorceryFramework.LearningTreeNodeDef ParentName = "LearningTreeNodeBase">
+		<learningTrackerDef>ISFE_LearningTrackerTree_Logos_Two</learningTrackerDef>
+		<defName>ISFE_Node_Logos_Tools</defName>
+		<label>Experimental tools</label>
+		<description>You need the capability to test things, and that requires you to figure out what tools you need.</description>
+		
+		<coordX>0</coordX>
+		<coordY>0</coordY>
+		<pointReq>1</pointReq>
+		
+		<abilityGain>
+			<li>ISFE_Sorcery_Logos_Testing</li>
+		</abilityGain>
+		
+		<hediffAdd>
+			<li><hediffDef>ISFE_EnhancedIntel</hediffDef><severity>1</severity></li>
+		</hediffAdd>
+	</ItsSorceryFramework.LearningTreeNodeDef>
+	
+	<ItsSorceryFramework.LearningTreeNodeDef ParentName = "LearningTreeNodeBase">
+		<learningTrackerDef>ISFE_LearningTrackerTree_Logos_Two</learningTrackerDef>
+		<defName>ISFE_Node_Logos_Design</defName>
+		<label>Experimental design</label>
+		<description>Having a good experimental design allows you to determine the true effect of different factors.</description>
+		
+		<coordX>1</coordX>
+		<coordY>0</coordY>
+		<pointReq>3</pointReq>
+				
+		<prereqs>
+			<li>ISFE_Node_Logos_Tools</li>
+		</prereqs>
+	</ItsSorceryFramework.LearningTreeNodeDef>
+	
+	<ItsSorceryFramework.LearningTreeNodeDef ParentName = "LearningTreeNodeBase">
+		<learningTrackerDef>ISFE_LearningTrackerTree_Logos_Two</learningTrackerDef>
+		<defName>ISFE_Node_Logos_Surrender</defName>
+		<label>Give up</label>
+		<description>It's too hard. I give up.</description>
+		
+		<coordX>2</coordX>
+		<coordY>1</coordY>
+		<pointReq>0</pointReq>
+				
+		<prereqs>
+			<li>ISFE_Node_Logos_Design</li>
+			<li>ISFE_Node_Logos_Tools</li>
+		</prereqs>
+		<prereqMode>Min</prereqMode>
+		<prereqModeMin>1</prereqModeMin>
+		
+		<capMods>
+			<li>
+				<capacity>Manipulation</capacity>
+				<offset>1</offset>
+			</li>
+			<li>
+				<capacity>BloodPumping</capacity>
+				<offset>0.5</offset>
+			</li>
+		</capMods>
+		
+		<hediffRemove>
+			<li>ISFE_EnhancedIntel</li>
+		</hediffRemove>
+	</ItsSorceryFramework.LearningTreeNodeDef>
+	
+	<ItsSorceryFramework.LearningTreeNodeDef ParentName = "LearningTreeNodeBase">
+		<learningTrackerDef>ISFE_LearningTrackerTree_Logos_Two</learningTrackerDef>
+		<defName>ISFE_Node_Logos_Refinement</defName>
+		<label>Experimental refinement</label>
+		<description>Make sure to develop proper controls.</description>
+		
+		<coordX>2</coordX>
+		<coordY>0</coordY>
+		<pointReq>2</pointReq>
+				
+		<prereqs>
+			<li>ISFE_Node_Logos_Design</li>
+		</prereqs>
+		<exclusiveNodes>
+			<li>ISFE_Node_Logos_Surrender</li>
+		</exclusiveNodes>
+		
+		<hediffAdjust>
+			<li><hediffDef>ISFE_EnhancedIntel</hediffDef><severity>3</severity></li>
+		</hediffAdjust>
+	</ItsSorceryFramework.LearningTreeNodeDef>
+	
+	<ItsSorceryFramework.LearningTreeNodeDef ParentName = "LearningTreeNodeBase">
+		<learningTrackerDef>ISFE_LearningTrackerTree_Logos_Two</learningTrackerDef>
+		<defName>ISFE_Node_Logos_Collection</defName>
+		<label>Data collection</label>
+		<description>Good data collection now saves a lot of heartache later.</description>
+		
+		<coordX>3</coordX>
+		<coordY>0</coordY>
+		<pointReq>2</pointReq>
+				
+		<prereqs>
+			<li>ISFE_Node_Logos_Refinement</li>
+		</prereqs>
+		
+		<hediffAdjust>
+			<li><hediffDef>ISFE_EnhancedIntel</hediffDef><severity>3</severity></li>
+		</hediffAdjust>
+	</ItsSorceryFramework.LearningTreeNodeDef>
+	
+	<ItsSorceryFramework.LearningTreeNodeDef ParentName = "LearningTreeNodeBase">
+		<learningTrackerDef>ISFE_LearningTrackerTree_Logos_Two</learningTrackerDef>
+		<defName>ISFE_Node_Logos_Conclusion</defName>
+		<label>Research conclusion</label>
+		<description>A through analysis allows the next bit of research to reach new heights.</description>
+		
+		<coordX>4</coordX>
+		<coordY>0</coordY>
+		<pointReq>2</pointReq>
+				
+		<prereqs>
+			<li>ISFE_Node_Logos_Collection</li>
+		</prereqs>
+		
+		<hediffAdjust>
+			<li><hediffDef>ISFE_EnhancedIntel</hediffDef><severity>3</severity></li>
+		</hediffAdjust>
+	</ItsSorceryFramework.LearningTreeNodeDef>
+	
+	<!-- Example 2: Coomsumerism -->
+	<ItsSorceryFramework.LearningTrackerDef ParentName = "LearningTrackerProgress">
+		<learningTrackerClass>ItsSorceryFramework.LearningTracker_Progress</learningTrackerClass>
+		<defName>ISFE_LearningTrackerProgress_Coomsumerism</defName>
+		<label>Coomer Stats</label>
+		<bgPath>UI/LearningTracker/CoomerMeme</bgPath>
+	</ItsSorceryFramework.LearningTrackerDef>
+	
 	<ItsSorceryFramework.LearningTrackerDef ParentName = "LearningTrackerTree">
 		<learningTrackerClass>ItsSorceryFramework.LearningTracker_Tree</learningTrackerClass>
 		<defName>ISFE_LearningTrackerTree_Coomsumerism_CoomerBasics</defName>
 		<label>Coomer Basics</label>
 	</ItsSorceryFramework.LearningTrackerDef>
-
+	
 	<ItsSorceryFramework.LearningTreeNodeDef ParentName = "LearningTreeNodeBase">
 		<learningTrackerDef>ISFE_LearningTrackerTree_Coomsumerism_CoomerBasics</learningTrackerDef>
 		<defName>ISFE_Node_Coomsumerism_SeedFound</defName>
@@ -214,8 +430,7 @@ Only the capMod offset currently works.
 		<learningTrackerDef>ISFE_LearningTrackerTree_Coomsumerism_CoomerBasics</learningTrackerDef>
 		<defName>ISFE_Node_Coomsumerism_SeedPlanting</defName>
 		<label>Seeding techniques</label>
-		<description>A study on how to plant seeds deep into fertile soil, providing the best methods for fertilization 
-for only $19.99 per month (additional conditions may apply).</description>
+		<description>A study on how to plant seeds deep into fertile soil, providing the best methods for fertilization for only $19.99 per month (additional conditions may apply).</description>
 		
 		<coordX>1</coordX>
 		<coordY>0</coordY>
@@ -234,8 +449,7 @@ for only $19.99 per month (additional conditions may apply).</description>
 		<learningTrackerDef>ISFE_LearningTrackerTree_Coomsumerism_CoomerBasics</learningTrackerDef>
 		<defName>ISFE_Node_Coomsumerism_SeedGerm</defName>
 		<label>Seed germination</label>
-		<description>A course on the tools of the trade needed to nurture the best possible seedling possible, 
-including a catalog where you can learn to find a good bargain for sowing seeds.</description>
+		<description>A course on the tools of the trade needed to nurture the best possible seedling possible, including a catalog where you can learn to find a good bargain for sowing seeds.</description>
 		
 		<coordX>2</coordX>
 		<coordY>0</coordY>
@@ -254,8 +468,7 @@ including a catalog where you can learn to find a good bargain for sowing seeds.
 		<learningTrackerDef>ISFE_LearningTrackerTree_Coomsumerism_CoomerBasics</learningTrackerDef>
 		<defName>ISFE_Node_Coomsumerism_SeedPurchase</defName>
 		<label>Seed-o-coomics</label>
-		<description>The advanced course on learning how the seeding market works, 
-allowing you to retire early to a life of pleasure.</description>
+		<description>The advanced course on learning how the seeding market works, allowing you to retire early to a life of pleasure.</description>
 		
 		<coordX>3</coordX>
 		<coordY>0</coordY>
@@ -274,8 +487,7 @@ allowing you to retire early to a life of pleasure.</description>
 		<learningTrackerDef>ISFE_LearningTrackerTree_Coomsumerism_CoomerBasics</learningTrackerDef>
 		<defName>ISFE_Node_Coomsumerism_PartyCondition</defName>
 		<label>Party conditioning</label>
-		<description>Training meant to provide the endurance required to work long and hard, through excessive consumption. 
-This includes learning how to waste conditioner on yourself, for a soft touch from even the hardest body parts.</description>
+		<description>Training meant to provide the endurance required to work long and hard, through exccessive consumption. This includes learning how to waste conditioner on yourself, for a soft touch from even the hardest body parts.</description>
 		
 		<coordX>3</coordX>
 		<coordY>1</coordY>
@@ -287,6 +499,14 @@ This includes learning how to waste conditioner on yourself, for a soft touch fr
 		<prereqsResearch>
 			<li>Brewing</li>
 		</prereqsResearch>
+		<prereqsStats>
+			<li>
+				<mode>Greater</mode>
+				<statReqs>
+					<MoveSpeed>3</MoveSpeed>
+				</statReqs>
+			</li>
+		</prereqsStats>
 		
 		<capMods>
 			<li>
@@ -304,8 +524,7 @@ This includes learning how to waste conditioner on yourself, for a soft touch fr
 		<learningTrackerDef>ISFE_LearningTrackerTree_Coomsumerism_CoomerBasics</learningTrackerDef>
 		<defName>ISFE_Node_Coomsumerism_OiledMuscles</defName>
 		<label>Oiled muscles</label>
-		<description>Training meant to provide increase strength and resilience. 
-Nothing says beauty like a glistening body in the sun on a nice beach.</description>
+		<description>Training meant to provide increase strength and resilience. Nothing says beauty like a glistening body in the sun on a nice beach.</description>
 		
 		<coordX>3</coordX>
 		<coordY>2</coordY>
@@ -333,8 +552,7 @@ Nothing says beauty like a glistening body in the sun on a nice beach.</descript
 		<learningTrackerDef>ISFE_LearningTrackerTree_Coomsumerism_CoomerBasics</learningTrackerDef>
 		<defName>ISFE_Node_Coomsumerism_ExpandedDesires</defName>
 		<label>Desire expanded</label>
-		<description>Training meant to aid a practitioner with reflecting and refining their desires, 
-while making him or her more desirable in turn. The greatest beauty only comes when a goal is aligned with a will.</description>
+		<description>Training meant to aid a practitioner with reflecting and refining their desires, while making him or her more desirable in turn. The greatest beauty only comes when a goal is aligned with a will.</description>
 		
 		<coordX>3</coordX>
 		<coordY>3</coordY>
@@ -361,5 +579,36 @@ while making him or her more desirable in turn. The greatest beauty only comes w
 			<PawnBeauty>1</PawnBeauty>
 		</statOffsets>
 	</ItsSorceryFramework.LearningTreeNodeDef>
+	
+	
+	<!-- Example 3: Sin Exorcism -->
+	<ItsSorceryFramework.LearningTrackerDef ParentName = "LearningTrackerProgress">
+		<learningTrackerClass>ItsSorceryFramework.LearningTracker_Progress</learningTrackerClass>
+		<defName>ISFE_LearningTrackerProgress_Sin</defName>
+		<label>sin summary</label>
+		<bgPath>UI/LearningTracker/SinExorcism</bgPath>
+	</ItsSorceryFramework.LearningTrackerDef>
+	
+	<ItsSorceryFramework.LearningTrackerDef ParentName = "LearningTrackerTree">
+		<learningTrackerClass>ItsSorceryFramework.LearningTracker_Tree</learningTrackerClass>
+		<defName>ISFE_LearningTrackerTree_Sin</defName>
+		<label>1st Book of Sin</label>
+	</ItsSorceryFramework.LearningTrackerDef>
+	
+	<ItsSorceryFramework.LearningTreeNodeDef ParentName = "LearningTreeNodeBase">
+		<learningTrackerDef>ISFE_LearningTrackerTree_Sin</learningTrackerDef>
+		<defName>ISFE_Node_Sin_Initiation</defName>
+		<label>Initiation</label>
+		<description>Gain the power to fight evil spirits.</description>
+		
+		<coordX>0</coordX>
+		<coordY>0</coordY>
+		<pointReq>0</pointReq>
+		
+		<abilityGain>
+			<li>ISFE_SinExorcism_SinTransfer</li>
+		</abilityGain>
+	</ItsSorceryFramework.LearningTreeNodeDef>
+	
 </Defs>
 ```

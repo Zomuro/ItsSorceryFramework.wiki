@@ -3,7 +3,7 @@
 </p>
 
 ## Summary
-This version of the Inverted EnergyTracker class implements the same “turn-based” mode of RPGTurnBased.
+This version of the **Inverted EnergyTracker** class implements the same “turn-based” mode of **RPGTurnBased**.
 
 The setup involves the following key values that need to be defined in some form within the **EnergyTrackerDef**:
 

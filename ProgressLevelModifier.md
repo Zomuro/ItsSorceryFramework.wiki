@@ -89,6 +89,42 @@ Used to remove all Hediffs with matching HediffDefs.
 </hediffRemove>
 ```
 
+#### options
+Provides the ability to choose from a set of bonuses. Similar to ProgressLevelModifier in structure.
+
+```XML
+<options>
+	<li>
+		<label>Speed</label>
+		<description>The quicker your legs, the quicker the mind.</description>
+		<statOffsets>
+			<MoveSpeed>0.25</MoveSpeed>
+		</statOffsets>
+	</li>
+	<li>
+		<label>Wit</label>
+		<description>Clever men and women do much more with the same amount of knowledge.</description>
+		<statOffsets>
+			<GlobalLearningFactor>0.1</GlobalLearningFactor>
+		</statOffsets>
+	</li>
+	<li>
+		<label>Focus</label>
+		<description>Steady towards the goal- that's how progress is really made.</description>
+		<statOffsets>
+			<PainShockThreshold>-0.05</PainShockThreshold>
+		</statOffsets>
+	</li>
+</options>
+```
+
+#### optionChoices
+Sets the number of options a player can select from when leveling up. If the value of this field is -1 or greater than the number of options, the game will allow all options to show.
+
+```XML
+<optionChoices>2</optionChoices>
+```
+
 #### pointGain
 Defines the amount of skill points gained/lost. Default value = 1.
 

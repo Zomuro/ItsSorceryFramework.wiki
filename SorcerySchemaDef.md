@@ -1,14 +1,16 @@
 ## Summary
 
-As noted before, **SorcerySchemaDefs** are constructed with three primary components:
-1. A list of **EnergyTrackerDefs**.
-2. A list of **LearningTrackerDefs**.
-3. A **ProgressTrackerDef**.
+As noted before, SorcerySchemaDefs are constructed with three primary components:
+1. A list of EnergyTrackerDefs.
+2. A list of LearningTrackerDefs.
+3. A ProgressTrackerDef.
 
 These in turn are used to construct the crucial components of a **SorcerySchema**, respectively:
 1. A list of **EnergyTrackers**, defining how the system handles energy types.
-1. A list of **LearningTrackers**, meant to show how pawns learn "skills" that grant buffs or abilities.
-1. A **ProgressTracker**, which outlines how a pawn levels up the magic system.
+2. A list of **LearningTrackers**, meant to show how pawns learn "skills" that grant buffs or abilities.
+3. A **ProgressTracker**, which outlines how a pawn levels up the magic system.
+
+As a side note, the initialization process also creates a LearningNodeRecord, which keeps track of node completion across all LearningTrackers.
 
 ## Example(s)
 

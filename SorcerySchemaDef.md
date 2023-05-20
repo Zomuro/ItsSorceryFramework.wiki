@@ -5,10 +5,10 @@ As noted before, SorcerySchemaDefs are constructed with three primary components
 2. A list of LearningTrackerDefs.
 3. A ProgressTrackerDef.
 
-These in turn are used to construct the crucial components of a **SorcerySchema**, respectively:
-1. A list of **EnergyTrackers**, defining how the system handles energy types.
-2. A list of **LearningTrackers**, meant to show how pawns learn "skills" that grant buffs or abilities.
-3. A **ProgressTracker**, which outlines how a pawn levels up the magic system.
+These in turn are used to construct the crucial components of a SorcerySchema, respectively:
+1. A list of EnergyTrackers, defining how the system handles energy types.
+2. A list of LearningTrackers, meant to show how pawns learn "skills" that grant buffs or abilities.
+3. A ProgressTracker, which outlines how a pawn levels up the magic system.
 
 As a side note, the initialization process also creates a LearningNodeRecord, which keeps track of node completion across all LearningTrackers.
 
@@ -35,7 +35,7 @@ As a side note, the initialization process also creates a LearningNodeRecord, wh
 	</ItsSorceryFramework.SorcerySchemaDef>
 </Defs>
 ```
-Example 1: **SorcerySchemaDef** of Logos Experimentia.
+Example 1: SorcerySchemaDef of Logos Experimentia.
 
 ```XML
 <Defs>
@@ -56,7 +56,7 @@ Example 1: **SorcerySchemaDef** of Logos Experimentia.
 	</ItsSorceryFramework.SorcerySchemaDef>
 </Defs>
 ```
-Example 2: **SorcerySchemaDef** of Coomsumerism.
+Example 2: SorcerySchemaDef of Coomsumerism.
 
 ```XML
 <Defs>
@@ -77,4 +77,4 @@ Example 2: **SorcerySchemaDef** of Coomsumerism.
 	</ItsSorceryFramework.SorcerySchemaDef>
 </Defs>
 ```
-Example 3: **SorcerySchemaDef** of Sin Exorcism.
+Example 3: SorcerySchemaDef of Sin Exorcism.

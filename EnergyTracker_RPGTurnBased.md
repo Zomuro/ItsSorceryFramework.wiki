@@ -4,15 +4,15 @@
 
 ## Summary
 
-This version of the RPG **EnergyTracker** class causes energy / mana to regenerate in intervals. If a pawn with a **SorcerySchema** that uses a **RPGTurnBased EnergySchema** is both selected and drafted, the game pauses each time the pawn gains energy. Doing so simulates “turns” in a real-time colony simulator game.
+This version of the RPG EnergyTracker class causes energy / mana to regenerate in intervals. If a pawn with a SorcerySchema that uses a RPGTurnBased EnergySchema is both selected and drafted, the game pauses each time the pawn gains energy. Doing so simulates “turns” in a real-time colony simulator game.
 
 The setup involves the following key values:
 
-* **energyMaxStatDef**
-* **energyMinStatDef**
-* **energyRecoveryStatDef**
-* **underBarRecoveryFactor**
-* **turnTicks**
+* energyMaxStatDef
+* energyMinStatDef
+* energyRecoveryStatDef
+* underBarRecoveryFactor
+* turnTicks
 
 When a pawn uses an ability, energy will decrease (i.e. from 40 to 30).
 

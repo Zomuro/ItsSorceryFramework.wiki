@@ -1,19 +1,19 @@
 ## Summary
-**SorceryDefs** are descended from AbilityDefs, and are designed to be compatible with existing ability comps and similar in structure to vanilla code. There are a couple of key differences:
+SorceryDefs are descended from AbilityDefs, and are designed to be compatible with existing ability comps and similar in structure to vanilla code. There are a couple of key differences:
 
-First, **SorceryDefs** make use of the framework's own abilityClass, gizmoClass, and category:
+First, SorceryDefs make use of the framework's own abilityClass, gizmoClass, and category:
 ```XML
 	<abilityClass>ItsSorceryFramework.Sorcery</abilityClass>
 	<gizmoClass>ItsSorceryFramework.Command_Sorcery</gizmoClass>
 	<category>Sorcery</category>
 ```
 
-Secondly, all **SorceryDefs** are linked to a **SorcerySchema**.
+Secondly, all SorceryDefs are linked to a SorcerySchema.
 ```XML
 	<sorcerySchema>ISFE_LogosExperimentia</sorcerySchema>
 ```
 
-Lastly, **SorceryDefs** must use the statDefs that were defined as the energy units for their **SorcerySchema's EnergyTrackers**.
+Lastly, SorceryDefs must use the statDefs that were defined as the energy units for their SorcerySchema's EnergyTrackers.
 ```XML
 	<statBases>
 		<ISFE_Brainpower>25</ISFE_Brainpower>

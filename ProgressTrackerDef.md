@@ -1,17 +1,17 @@
 ## Summary
 
-**ProgressTrackerDefs** allow the player to define how pawns level up, and the benefits they gain by doing so.
+ProgressTrackerDefs allow the player to define how pawns level up, and the benefits they gain by doing so.
 
-A **SorcerySchema’s ProgressTracker** handles the question “How will a pawn level up?” Unlike with **EnergyTrackers** and **LearningTrackers**, a **SorcerySchema** only has one **ProgressTracker**. When you think of experience, stat gains on leveling up, etc., you want a **ProgressTracker**.
+A SorcerySchema’s ProgressTracker handles the question “How will a pawn level up?” Unlike with EnergyTrackers and LearningTrackers, a SorcerySchema only has one ProgressTracker. When you think of experience, stat gains on leveling up, etc., you want a ProgressTracker.
 
 ## General
 #### progressTrackerClass
-Used to set the type of **ProgressTracker** the def defines. Currently, this is only the **ProgressTracker_RPG** class.
+Used to set the type of ProgressTracker the def defines. Currently, this is only the ProgressTracker_RPG class.
 
 #### progressHediff
-HediffDef of the Hediff linked to the **SorcerySchema**. The stat and capability modifiers are applied to this Hediff, and it serves as a way to quickly view the magic system AND the progress to the next level.
+HediffDef of the Hediff linked to the SorcerySchema. The stat and capability modifiers are applied to this Hediff, and it serves as a way to quickly view the magic system AND the progress to the next level.
 
-Additionally, the HediffDef defines the starting level of the magic system, the minimum level, and the maximum level. The hediff class should also be of **Hediff_ProgressLevel**.
+Additionally, the HediffDef defines the starting level of the magic system, the minimum level, and the maximum level. The hediff class should also be of Hediff_ProgressLevel.
 
 ```XML
 <HediffDef ParentName="ProgressTrackerHediffBase"> 
@@ -44,7 +44,7 @@ Translated key, used as the label for the notification letter's description. By 
 ```
 
 #### skillPointLabelKey
-Translated key, used as the label for the "skill points" gained from the **ProgressTracker** and used in a **LearningTracker**.
+Translated key, used as the label for the "skill points" gained from the ProgressTracker and used in a LearningTracker.
 
 By default, this key is "ISF_SkillPointLabel".
 
@@ -67,7 +67,7 @@ By default this value is 1.1.
 Unused.
 
 #### levelLabels
-List of **ProgressLevelLabels** (a level and a string) to define custom labels at particular level brackets.
+List of ProgressLevelLabels (a level and a string) to define custom labels at particular level brackets.
 
 ```XML
 <levelLabels>
@@ -79,11 +79,11 @@ List of **ProgressLevelLabels** (a level and a string) to define custom labels a
 ```
 
 #### levelFactors
-List of **ProgressLevelModifier** to define what bonuses a pawn gains from a magic system. The levelFactor with the highest level that evenly divides the next level is used to determine the bonus when leveling up. 
+List of ProgressLevelModifier to define what bonuses a pawn gains from a magic system. The levelFactor with the highest level that evenly divides the next level is used to determine the bonus when leveling up. 
 
 If the next level is 5 and you have two levelFactors, one with level 1 and the other at level 5, the levelFactor with level 5 will be used. At level 6, the levelFactor with level 1 will be used.
 
-See the page on **ProgressLevelModifier** for more specifics.
+See the page on ProgressLevelModifier for more specifics.
 
 ```XML
 <levelFactors>
@@ -103,9 +103,9 @@ See the page on **ProgressLevelModifier** for more specifics.
 ```
 
 #### levelSpecifics
-List of **ProgressLevelModifier** to define what bonuses a pawn gains from a magic system when they reach a particular level. 
+List of ProgressLevelModifier to define what bonuses a pawn gains from a magic system when they reach a particular level. 
 
-See the page on **ProgressLevelModifier** for more specifics.
+See the page on ProgressLevelModifier for more specifics.
 
 ```XML
 <levelSpecifics>
@@ -131,7 +131,7 @@ See the page on **ProgressLevelModifier** for more specifics.
 ```
 
 #### expTags
-List of **ProgressEXPTagDefs** that defines how a pawn can level up through the **ProgressTracker**. The base worker classes are as below:
+List of ProgressEXPTagDefs that defines how a pawn can level up through the ProgressTracker. The base worker classes are as below:
 
 <div align="center">
 

@@ -1,6 +1,6 @@
 ## Summary
 
-This specific **LearningTracker** allows creators to build a skill tree, providing players an avenue for giving pawns passives, abilities, and hediffs.
+This specific LearningTracker allows creators to build a skill tree, providing players an avenue for giving pawns passives, abilities, and hediffs.
 
 ## Example
 ```XML

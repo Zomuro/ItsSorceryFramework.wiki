@@ -6,7 +6,7 @@
 Vancian magic represents an interesting possibility in terms of gameplay mechanics, in my own opinion. By constraining players to a limited number of casts, it forces them to carefully utilize their sorceries to the greatest extent. Cast count also represents a useful method of balancing sorceries against each other.
 
 The setup involves the following key values:
-* **refreshTicks**
+* refreshTicks
 
 ## Example(s)
 ```XML

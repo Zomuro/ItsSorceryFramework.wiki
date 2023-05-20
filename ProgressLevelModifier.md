@@ -119,7 +119,7 @@ Provides the ability to choose from a set of bonuses. Similar to ProgressLevelMo
 ```
 
 #### optionChoices
-Sets the number of options a player can select from when leveling up. If the value of this field is -1 or greater than the number of options, the game will allow all options to show.
+Sets the number of options a player can select from when leveling up. If the value of this field is -1 or greater than the number of options, the game will allow all options to show. Default value = -1.
 
 ```XML
 <optionChoices>2</optionChoices>

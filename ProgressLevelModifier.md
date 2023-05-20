@@ -1,11 +1,11 @@
 ## Summary
-The **ProgressLevelModifier** gets used whenever a pawn levels up, causing several effects. This includes stat changes, Hediff alterations, and changes to abilities. It also governs stat point buildup.
+The ProgressLevelModifier gets used whenever a pawn levels up, causing several effects. This includes stat changes, Hediff alterations, and changes to abilities. It also governs stat point buildup.
 
 Note that the values in here are applied differently depending on the following conditions.
-* If used in a **ProgressTrackerDef's levelFactors**, the **ProgressLevelModifier** with the highest level that evenly divides the next level is used. This allows there to be a pattern of leveling bonuses.
-* If used in a **ProgressTrackerDef's levelSpecifics**, the **ProgressLevelModifier** with a level that equals the next level is used. In other words, the bonus for a **levelSpecifics ProgressLevelModifier** only applies once.
+* If used in a ProgressTrackerDef's levelFactors, the ProgressLevelModifier with the highest level that evenly divides the next level is used. This allows there to be a pattern of leveling bonuses.
+* If used in a ProgressTrackerDef's levelSpecifics, the ProgressLevelModifier with a level that equals the next level is used. In other words, the bonus for a levelSpecifics ProgressLevelModifier only applies once.
 
-In terms of structure, there are a lot of similarities between **ProgressLevelModifiers** and **LearningTreeNodeDefs**.
+In terms of structure, there are a lot of similarities between ProgressLevelModifiers and LearningTreeNodeDefs.
 
 ## General
 #### level

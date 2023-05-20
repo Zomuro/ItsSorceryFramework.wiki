@@ -3,15 +3,15 @@
 </p>
 
 ## Summary
-For some **SorcerySchema**, it makes more sense for the upper limit of a pawn’s energy bar to be the limiting factor from a lore perspective. In cases such as overheating or mental disturbance, where overuse of something can lead to deleterious conditions, an inverted energy system works best. 
+For some SorcerySchema, it makes more sense for the upper limit of a pawn’s energy bar to be the limiting factor from a lore perspective. In cases such as overheating or mental disturbance, where overuse of something can lead to deleterious conditions, an inverted energy system works best. 
 
-The setup involves the following key values that need to be defined in some form within the **EnergyTrackerDef**:
+The setup involves the following key values that need to be defined in some form within the EnergyTrackerDef:
 
-* **energyOverMaxStatDef**
-* **energyMaxStatDef**
-* **energyMinStatDef** 
-* **energyRecoveryStatDef**
-* **overBarRecoveryFactor**
+* energyOverMaxStatDef
+* energyMaxStatDef
+* energyMinStatDef 
+* energyRecoveryStatDef
+* overBarRecoveryFactor
 
 When a pawn uses an ability, energy will increase (i.e. from 30 to 40).
 

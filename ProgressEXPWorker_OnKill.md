@@ -1,7 +1,7 @@
 ## Summary
-**ProgressTrackers** with this worker gain a fixed amount of experience for each kill. The experience per kill is equal to fixedEXP.
+ProgressTrackers with this worker gain a fixed amount of experience for each kill. The experience per kill is equal to fixedEXP.
 
-If the **ProgressEXPTagDef's damageDefs** is empty, all kills done by all damage types provide experience. Otherwise, only kills done with defined damage types provide experience.
+If the ProgressEXPTagDef's damageDefs is empty, all kills done by all damage types provide experience. Otherwise, only kills done with defined damage types provide experience.
 
 ## Example
 ```XML

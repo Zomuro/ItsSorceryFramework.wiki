@@ -1,9 +1,9 @@
 ## Summary
-This worker, when attacked to a tag, allows **ProgressTrackers** to gain EXP when the pawn is leveling skills (Melee, Animals, Social, etc).
+This worker, when attacked to a tag, allows ProgressTrackers to gain EXP when the pawn is leveling skills (Melee, Animals, Social, etc).
 
 The experience gained is calculated by: EXP = skill experience * expFactor.
 
-If the **ProgressEXPTagDef's skillDefs** is empty, all skill exp provide experience. Otherwise, only the skills defined in the tag provide experience.
+If the ProgressEXPTagDef's skillDefs is empty, all skill exp provide experience. Otherwise, only the skills defined in the tag provide experience.
 
 ## Example
 ```XML

@@ -1,9 +1,9 @@
 ## Summary
-This worker allows **ProgressTrackers** to gain EXP when the pawn is performing a job.
+This worker allows ProgressTrackers to gain EXP when the pawn is performing a job.
 
 The experience per second is equal to fixedEXP.
 
-If the **ProgressEXPTagDef's jobSets** is empty, no experience is provided. Otherwise, only the **jobSets** defined in the tag provide experience.
+If the ProgressEXPTagDef's jobSets is empty, no experience is provided. Otherwise, only the jobSets defined in the tag provide experience.
 
 ## Example
 ```XML

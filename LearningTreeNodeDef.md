@@ -111,6 +111,27 @@ List of **NodeStatReqs** that must be completed for node completion. Each **Node
 	</prereqsStats>
 ```
 
+#### prereqsSkills
+
+List of **NodeSkillReqs** that must be completed for node completion. Each **NodeSkillReqs** is composed of a list of SkillLevels (a skillDef and a int level) and a **LearningNodeStatPrereqMode**, which includes the following:
+* Equal
+* NotEqual
+* Lesser
+* LesserEqual
+* Greater
+* GreaterEqual
+
+```XML
+	<prereqsSkills>
+		<li>
+			<mode>GreaterEqual</mode>
+			<skillReqs>
+				<li><skillDef>Intellectual</skillDef><level>3</level></li>
+			</skillReqs>
+		</li>
+	</prereqsSkills>
+```
+
 #### prereqsHediff
 List of **NodeHediffProps** that must be completed before the node itself can be done.
 
@@ -246,6 +267,15 @@ Only the capMod offset currently works.
 		<label>Birds and bees</label>
 		<description>The literal basics on being smart.</description>
 		
+		<prereqsSkills>
+			<li>
+				<mode>GreaterEqual</mode>
+				<skillReqs>
+					<li><skillDef>Intellectual</skillDef><level>3</level></li>
+				</skillReqs>
+			</li>
+		</prereqsSkills>
+		
 		<coordX>0</coordX>
 		<coordY>0</coordY>
 		<pointReq>1</pointReq>
@@ -268,6 +298,14 @@ Only the capMod offset currently works.
 				</statReqs>
 			</li>
 		</prereqsStats>
+		<prereqsSkills>
+			<li>
+				<mode>GreaterEqual</mode>
+				<skillReqs>
+					<li><skillDef>Intellectual</skillDef><level>4</level></li>
+				</skillReqs>
+			</li>
+		</prereqsSkills>
 		
 		<coordX>1</coordX>
 		<coordY>0</coordY>

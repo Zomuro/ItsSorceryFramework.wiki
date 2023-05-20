@@ -3,15 +3,15 @@
 </p>
 
 ## Summary
-In many magic systems, what fuels them is often immaterial, almost spiritually tinged. This can conflict with more science fiction systems, where the resource is tangible and easier to measure as well as explain. As a result, this **EnergyTracker** was built for systems that need to be refueled or reloaded.
+In many magic systems, what fuels them is often immaterial, almost spiritually tinged. This can conflict with more science fiction systems, where the resource is tangible and easier to measure as well as explain. As a result, this EnergyTracker was built for systems that need to be refueled or reloaded.
 
-I say this as if it was a serious design decision. It was, but I also wanted to make a milk-fueled **SorcerySchema** called Coomsumerism. 
+I say this as if it was a serious design decision. It was, but I also wanted to make a milk-fueled SorcerySchema called Coomsumerism. 
 
 The setup has the following key values:
 
-* **energyRecoveryStatDef** - StatDef defining how energy changes over time.
-* **energyMaxStatDef** - StatDef defining the maximum energy a pawn can carry.
-* **consumables** - a list of ThingDef and float pairs that defines how much energy a pawn gets from consuming something on the list.
+* energyRecoveryStatDef - StatDef defining how energy changes over time.
+* energyMaxStatDef - StatDef defining the maximum energy a pawn can carry.
+* consumables - a list of ThingDef and float pairs that defines how much energy a pawn gets from consuming something on the list.
 
 When a pawn uses an ability, energy will decrease (i.e. from 50 to 20).
 

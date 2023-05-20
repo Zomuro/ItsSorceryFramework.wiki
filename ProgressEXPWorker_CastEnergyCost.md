@@ -1,5 +1,5 @@
 ## Summary
-EXP tag that allows the **ProgressTracker** to gain EXP each time a pawn casts a related **Sorcery**. 
+EXP tag that allows the ProgressTracker to gain EXP each time a pawn casts a related Sorcery. 
 
 The experience gained is the total amount of energy used * expFactor.
 

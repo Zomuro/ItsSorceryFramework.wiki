@@ -1,9 +1,9 @@
 ## Summary
-The **EnergyTrackerDef** is used to define how abilities "cost" something to cast. To aid in this, there are a variety of fields used. Below is a quick summary of all the fields- the most relevant fields for each type of **EnergyTracker** will be outlined in their specific classes.
+The EnergyTrackerDef is used to define how abilities "cost" something to cast. To aid in this, there are a variety of fields used. Below is a quick summary of all the fields- the most relevant fields for each type of EnergyTracker will be outlined in their specific classes.
 
 ## General
 #### energyTrackerClass
-Used to define the type of **EnergyTracker** the **EnergyTrackerDef** will create. There are seven base classes (see below), but a custom **EnergyTracker** class can also be used.
+Used to define the type of EnergyTracker the EnergyTrackerDef will create. There are seven base classes (see below), but a custom EnergyTracker class can also be used.
 
 <div align="center">
 
@@ -33,7 +33,7 @@ By default, the key is "ISF_EnergyStatDesc".
 
 #### energyUnitStatDef
 
-The statDef that defines the "energy" used by the **EnergyTracker**. 
+The statDef that defines the "energy" used by the EnergyTracker. 
 
 When an ability is cast, the magic system will check if its statBases contains the energyUnitStatDef. If it does, the "energy" will be changed accordingly.
 
@@ -153,7 +153,7 @@ By default the energyRecoveryStatDef is EnergyRecovery_ItsSorcery.
 
 #### energyCostFactorStatDef
 
-StatDef whose value is multiplied with the "energy cost" of an ability to get the final "energy cost", as defined by the presence of energyUnitStatDef in a **SorceryDef**.
+StatDef whose value is multiplied with the "energy cost" of an ability to get the final "energy cost", as defined by the presence of energyUnitStatDef in a SorceryDef.
 
 By default the energyCostFactorStatDef is EnergyCostFactor_ItsSorcery.
 
@@ -189,9 +189,9 @@ HediffDef that defines what happens to the caster if they either goe in a overlo
 By default, there is no side effect.
 
 #### disableReasonKey
-Translated key used to explain to players why they can't cast a **Sorcery**, if it is because of the **EnergyTracker**.
+Translated key used to explain to players why they can't cast a Sorcery, if it is because of the EnergyTracker.
 
-By default, the key default depends on the **EnergyTracker** class.
+By default, the key default depends on the EnergyTracker class.
 
 ```XML
 <ISF_CommandDisableReasonBase>{0} does not possess enough energy to cast this.</ISF_CommandDisableReasonBase>
@@ -202,7 +202,7 @@ By default, the key default depends on the **EnergyTracker** class.
 
 ## Turn-Based Specific
 #### turnInfoKey
-Translation key used in the **EnergyTracker's** info button. Contextualizes turnTicks lorewise.
+Translation key used in the EnergyTracker's info button. Contextualizes turnTicks lorewise.
 
 By default, the key is "ISF_EnergyTrackerTurnInfo".
 
@@ -211,7 +211,7 @@ By default, the key is "ISF_EnergyTrackerTurnInfo".
 ```
 
 #### turnInfoDescKey
-Translation key used in the **EnergyTracker's** info button. A description that contextualizes turnTicks lorewise.
+Translation key used in the EnergyTracker's info button. A description that contextualizes turnTicks lorewise.
 
 By default, the key is "ISF_EnergyTrackerTurnInfoDesc".
 
@@ -239,7 +239,7 @@ By default, the key is "ISF_EnergyTrackerVancianRefresh".
 ```
 
 #### refreshInfoKey
-Translation key used in the **EnergyTracker's** info button. A label that contextualizes refreshTicks lorewise.
+Translation key used in the EnergyTracker's info button. A label that contextualizes refreshTicks lorewise.
 
 By default, the key is "ISF_EnergyTrackerRefreshInfo".
 
@@ -248,7 +248,7 @@ By default, the key is "ISF_EnergyTrackerRefreshInfo".
 ```
 
 #### refreshInfoDescKey
-Translation key used in the **EnergyTracker's** info button. A description that contextualizes refreshTicks lorewise.
+Translation key used in the EnergyTracker's info button. A description that contextualizes refreshTicks lorewise.
 
 By default, the key is "ISF_EnergyTrackerRefreshInfoDesc".
 
@@ -257,7 +257,7 @@ By default, the key is "ISF_EnergyTrackerRefreshInfoDesc".
 ```
 
 #### refreshTicks
-The amount of time (in ticks) it takes to refresh an **EnergyTracker**. Used in Vancian and VancianLifetime.
+The amount of time (in ticks) it takes to refresh an EnergyTracker. Used in Vancian and VancianLifetime.
 
 By default, refreshTicks is 60000.
 
@@ -270,7 +270,7 @@ StatDef multiplied with a "cast" price intended for Vancian sorceries.
 
 
 #### energyMaxCastStatDef
-StatDef used to define the maximum number of times a **Sorcery** can be cast in a Vancian system.
+StatDef used to define the maximum number of times a Sorcery can be cast in a Vancian system.
 
 #### castCountKey
 Translation key used in the ITab to show how many total casts left in an VancianLifetime system.

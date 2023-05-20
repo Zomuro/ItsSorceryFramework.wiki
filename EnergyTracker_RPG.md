@@ -3,7 +3,7 @@
 </p>
 
 ## Summary
-I’ve termed this **EnergyTracker_RPG** for the following reasons:
+I’ve termed this EnergyTracker_RPG for the following reasons:
 * There’s a clear limit on the maximum amount of energy (or mana) usable to cast spells and/or skills.
 * Utilizing spells and/or skills consumes mana, reducing energy.
 * My memory is getting worse, and pithy names are easier to remember.
@@ -11,10 +11,10 @@ I’ve termed this **EnergyTracker_RPG** for the following reasons:
 It also supports the ability for a pawn’s energy to go below 0 or above the maximum energy. Option one there is intended to be akin to “breaking limits”- a last resort. In comparison, option two refers to a sort of energy overload- this idea was borrowed from TF2’s overheal.
 
 The setup involves the following key values:
-* **energyMaxStatDef**
-* **energyMinStatDef**
-* **energyRecoveryStatDef**
-* **underBarRecoveryFactor**
+* energyMaxStatDef
+* energyMinStatDef
+* energyRecoveryStatDef
+* underBarRecoveryFactor
 
 When a pawn uses an ability, energy will decrease (i.e. from 40 to 30).
 

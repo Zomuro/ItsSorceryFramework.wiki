@@ -3,16 +3,16 @@
 </p>
 
 ## Summary
-This version of the **Inverted EnergyTracker** class implements the same “turn-based” mode of **RPGTurnBased**.
+This version of the Inverted EnergyTracker class implements the same “turn-based” mode of RPGTurnBased.
 
-The setup involves the following key values that need to be defined in some form within the **EnergyTrackerDef**:
+The setup involves the following key values that need to be defined in some form within the EnergyTrackerDef:
 
-* **energyOverMaxStatDef**
-* **energyMaxStatDef**
-* **energyMinStatDef** 
-* **energyRecoveryStatDef**
-* **overBarRecoveryFactor**
-* **turnTicks**
+* energyOverMaxStatDef
+* energyMaxStatDef
+* energyMinStatDef 
+* energyRecoveryStatDef
+* overBarRecoveryFactor
+* turnTicks
 
 When a pawn uses an ability, energy will increase (i.e. from 30 to 40).
 

@@ -1,14 +1,14 @@
 ## Summary
 
-**LearningTreeNodeDefs** are meant to be paired with **LearningTracker_Tree**; the relationship is similar to ResearchTabDefs and ResearchProjectDefs. These nodes can be unlocked using some form of skill points, gained by leveling up according to the **ProgressTrackerDef**. 
+LearningTreeNodeDefs are meant to be paired with LearningTracker_Tree; the relationship is similar to ResearchTabDefs and ResearchProjectDefs. These nodes can be unlocked using some form of skill points, gained by leveling up according to the ProgressTrackerDef. 
 
-Below, there's a variety of fields that define the requirements for "learning" a **LearningTreeNodeDef**.
+Below, there's a variety of fields that define the requirements for "learning" a LearningTreeNodeDef.
 
 ## General
 
 #### learningTrackerDef
 
-The **LearningTrackerDef** that the node is associated with. Make sure that the def's class is **LearningTracker_Tree**.
+The LearningTrackerDef that the node is associated with. Make sure that the def's class is LearningTracker_Tree.
 
 #### coordX
 
@@ -31,7 +31,7 @@ Boolean determining if the node is not visible by default without its prerequisi
 ## Requirements
 
 #### prereqs
-List of **LearningTreeNodeDefs** that must be completed before the node itself can be done.
+List of LearningTreeNodeDefs that must be completed before the node itself can be done.
 
 ```XML
 	<prereqs>
@@ -40,7 +40,7 @@ List of **LearningTreeNodeDefs** that must be completed before the node itself c
 ```
 
 #### prereqMode
-**LearningNodePrereqMode** used to determine how the prerequisite node system works.
+LearningNodePrereqMode used to determine how the prerequisite node system works.
 * All: all prerequisite nodes must be done.
 * Or: only one of the prerequisite nodes must be done.
 * Min: a minimum number of prerequisite nodes must be done.
@@ -68,7 +68,7 @@ List of ResearchProjectDefs that must be completed before the node itself can be
 ```
 
 #### prereqResearchMode
-**LearningNodePrereqMode** used to determine how the prerequisite research system works.
+LearningNodePrereqMode used to determine how the prerequisite research system works.
 * All: all prerequisite researches must be done.
 * Or: only one of the prerequisite researches must be done.
 * Min: a minimum number of prerequisite researches must be done.
@@ -86,7 +86,7 @@ Int used to define how many prerequisite researches must be completed before all
 ```
 #### prereqsStats
 
-List of **NodeStatReqs** that must be completed for node completion. Each **NodeStatReqs** is composed of a list of StatModifiers and a **LearningNodeStatPrereqMode**, which includes the following:
+List of NodeStatReqs that must be completed for node completion. Each NodeStatReqs is composed of a list of StatModifiers and a LearningNodeStatPrereqMode, which includes the following:
 * Equal
 * NotEqual
 * Lesser
@@ -113,7 +113,7 @@ List of **NodeStatReqs** that must be completed for node completion. Each **Node
 
 #### prereqsSkills
 
-List of **NodeSkillReqs** that must be completed for node completion. Each **NodeSkillReqs** is composed of a list of SkillLevels (a skillDef and a int level) and a **LearningNodeStatPrereqMode**, which includes the following:
+List of NodeSkillReqs that must be completed for node completion. Each NodeSkillReqs is composed of a list of SkillLevels (a skillDef and a int level) and a LearningNodeStatPrereqMode, which includes the following:
 * Equal
 * NotEqual
 * Lesser
@@ -133,7 +133,7 @@ List of **NodeSkillReqs** that must be completed for node completion. Each **Nod
 ```
 
 #### prereqsHediff
-List of **NodeHediffProps** that must be completed before the node itself can be done.
+List of NodeHediffProps that must be completed before the node itself can be done.
 
 ```XML
 	<prereqsHediff>
@@ -142,7 +142,7 @@ List of **NodeHediffProps** that must be completed before the node itself can be
 ```
 
 #### exclusiveNodes
-List of **LearningTreeNodeDefs**. If even one of the nodes in the list is completed, it will lock out this node. This also applies vise versa: if this node is done, it will lock out all the nodes on the list.
+List of LearningTreeNodeDefs. If even one of the nodes in the list is completed, it will lock out this node. This also applies vise versa: if this node is done, it will lock out all the nodes on the list.
 
 ```XML
 	<exclusiveNodes>
@@ -200,7 +200,7 @@ If the node is completed, remove all the Hediffs on the list from the pawn.
 ```
 
 #### statOffsets
-If the node is completed, add all the statOffsets to the **ProgressTracker's** Hediff.
+If the node is completed, add all the statOffsets to the ProgressTracker's Hediff.
 
 ```XML
 	<statOffsets>
@@ -209,7 +209,7 @@ If the node is completed, add all the statOffsets to the **ProgressTracker's** H
 ```
 
 #### statFactors
-If the node is completed, add all the statFactors to the **ProgressTracker's** Hediff.
+If the node is completed, add all the statFactors to the ProgressTracker's Hediff.
 
 Adjusting statFactors will not continually multiply, only add to the multiplier.
 
@@ -220,7 +220,7 @@ Adjusting statFactors will not continually multiply, only add to the multiplier.
 ```
 
 #### capMods
-If the node is completed, add all the capMods to the **ProgressTracker's** Hediff.
+If the node is completed, add all the capMods to the ProgressTracker's Hediff.
 
 Only the capMod offset currently works.
 

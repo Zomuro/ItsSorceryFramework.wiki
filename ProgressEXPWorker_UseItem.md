@@ -1,9 +1,9 @@
 ## Summary
-This worker, when attacked to a tag, allows **ProgressTrackers** to gain EXP when the pawn uses an item.
+This worker, when attacked to a tag, allows ProgressTrackers to gain EXP when the pawn uses an item.
 
 The experience gained is calculated by: EXP = item exp * expFactor * expFactorStat value.
 
-If the **ProgressEXPTagDef's expItems** is empty, this worker does nothing. Otherwise, only the ThingDefs defined in the tag provide experience.
+If the ProgressEXPTagDef's expItems is empty, this worker does nothing. Otherwise, only the ThingDefs defined in the tag provide experience.
 
 ## Example
 ```XML

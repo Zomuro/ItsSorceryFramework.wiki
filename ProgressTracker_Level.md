@@ -1,6 +1,6 @@
 ## Summary
 
-This specific **ProgressTracker** class emulates a traditional RPG leveling system.
+This specific ProgressTracker class emulates a traditional RPG leveling system.
 
 ## Example
 ```XML

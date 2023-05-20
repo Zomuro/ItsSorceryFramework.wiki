@@ -1,10 +1,10 @@
 ## Summary
 
-**ProgressEXPTagDefs** allow the player to define how the **ProgressTracker** gains experience. Modders can put in a wide variety of these defs to cover a variety of scenarios, from only gaining experience by killing to gaining EXP from tomes of knowledge.
+ProgressEXPTagDefs allow the player to define how the ProgressTracker gains experience. Modders can put in a wide variety of these defs to cover a variety of scenarios, from only gaining experience by killing to gaining EXP from tomes of knowledge.
 
 ## General
 #### workerClass
-Used to set the type of **ProgressEXPWorker** the def defines. Below are the base worker classes.
+Used to set the type of ProgressEXPWorker the def defines. Below are the base worker classes.
 
 <div align="center">
 
@@ -25,7 +25,7 @@ Float providing a fixed experience value. By default this value is 0.
 ```
 
 #### jobSets
-List of **EXPJobSets**, which in turn are defined by a string label and a list of JobDefs.
+List of EXPJobSets, which in turn are defined by a string label and a list of JobDefs.
 ```XML
 <jobSets>
 	<li>
@@ -59,12 +59,12 @@ List of SkillDefs used by certain worker classes to determine experience gain.
 ```
 
 #### expItems
-List of **EXPConsumableItems**, "consumable" items that provide experience. These items are in turn defined by:
+List of EXPConsumableItems, "consumable" items that provide experience. These items are in turn defined by:
 
-* **thingDef**, for whichever item gives EXP.
-* **exp**, how much EXP is given upon using the item.
-* **expFactorStat**, a StatDef whose value multiplies the EXP gained. By default, it is null; if null, exp is multiplied by 1.
-* **gainEXPTransKey**, a translated key used in the FloatMenu. By default this key is "ISF_UseEXPItem".
+* thingDef, for whichever item gives EXP.
+* exp, how much EXP is given upon using the item.
+* expFactorStat, a StatDef whose value multiplies the EXP gained. By default, it is null; if null, exp is multiplied by 1.
+* gainEXPTransKey, a translated key used in the FloatMenu. By default this key is "ISF_UseEXPItem".
 
 ```XML
 <expItems>

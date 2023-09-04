@@ -60,6 +60,4 @@ ProgressEXPWorker Classes
 
 [SorceryDef](SorceryDef)
 
-# SorcerySchema :scroll:
-
 # Misc :wrench:

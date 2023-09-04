@@ -59,3 +59,7 @@ ProgressEXPWorker Classes
 # Sorceries :fire:
 
 [SorceryDef](SorceryDef)
+
+# SorcerySchema :scroll:
+
+# Misc :wrench:

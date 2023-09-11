@@ -65,4 +65,4 @@ ProgressEXPWorker Classes
 Mod Extensions
 
 * [ModExtension_PawnGenSchemaSet](ModExtension_PawnGenSchemaSet)
-* ModExtension_SchemaAddition
+* [ModExtension_SchemaAddition](ModExtension_SchemaAddition)

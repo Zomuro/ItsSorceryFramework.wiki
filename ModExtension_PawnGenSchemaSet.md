@@ -1,5 +1,5 @@
 ## Summary
-Pawns can be generated with SorcerySchemas using ModExtension_PawnGenSchemaSet. The extension allows modders to set magic systems on pawnkinds, and to create schemaMappings- in a sense, different "preset" magic systems that can be randomly chosen from.
+Pawns can be generated with SorcerySchemas using ModExtension_PawnGenSchemaSet on PawnKindDefs. The extension allows modders to set magic systems on pawnkinds, and to create schemaMappings- in a sense, different "preset" magic systems that can be randomly chosen from.
 
 This extension is useful to specifically define the following:
 

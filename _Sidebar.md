@@ -61,3 +61,8 @@ ProgressEXPWorker Classes
 [SorceryDef](SorceryDef)
 
 # Misc :wrench:
+
+Mod Extensions
+
+* ModExtension_PawnGenSchemaSet
+* ModExtension_SchemaAddition

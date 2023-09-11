@@ -23,6 +23,7 @@ Lastly, SorceryDefs must use the statDefs that were defined as the energy units 
 		<Ability_Duration>120</Ability_Duration>
 	</statBases>
 ```
+With the addition of Biotech, abilities can be used automatically by pawns if they fulfill certain conditions. Sorceries (which are based on abilities) should be autocastable by pawns, following a similar method with gene-based abilities.
 
 ## Examples
 ```XML

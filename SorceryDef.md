@@ -30,7 +30,7 @@ Lastly, SorceryDefs must use the statDefs that were defined as the energy units 
   <img width="768" src="https://imgur.com/y9dYMKA.png">
 </p>
 
-With the addition of Biotech, abilities can be used automatically by pawns if they fulfill certain conditions. Sorceries (which are based on abilities) should be autocastable by pawns, following a similar method with gene-based abilities (ensuring that abilities have aiCanUse = true & cooldownTicksRange set on the XML side). See sample code and Biotech abilities for examples.
+After the addition of the Biotech DLC, abilities could be used automatically by pawns if they fulfill certain conditions, even in vanilla. Sorceries (which are based on abilities) should be autocastable by pawns, following a similar method with gene-based abilities (ensuring that abilities have aiCanUse = true & cooldownTicksRange set on the XML side). See sample code and Biotech abilities for examples.
 
 ```XML
 	<aiCanUse>true</aiCanUse>

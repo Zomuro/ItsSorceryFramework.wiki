@@ -37,10 +37,10 @@ This extension is useful to specifically define the following:
                 <forceLevel>True</forceLevel>
                 <level>5</level>
                 <requiredNodes>
-                  <li><nodeDef>ISFE_Node_Coomsumerism_SeedFound</nodeDef><forceHediff>False</forceHediff><forceSkill>False</forceSkill></li>
-                  <li><nodeDef>ISFE_Node_Coomsumerism_SeedPlanting</nodeDef><forceHediff>False</forceHediff><forceSkill>False</forceSkill></li>
-                  <li><nodeDef>ISFE_Node_Coomsumerism_SeedGerm</nodeDef><forceHediff>False</forceHediff><forceSkill>False</forceSkill></li>
-                  <li><nodeDef>ISFE_Node_Coomsumerism_SeedPurchase</nodeDef><forceHediff>False</forceHediff><forceSkill>False</forceSkill></li>
+                  <li><nodeDef>ISFE_Node_Coomsumerism_SeedFound</nodeDef></li>
+		  <li><nodeDef>ISFE_Node_Coomsumerism_SeedPlanting</nodeDef></li>
+		  <li><nodeDef>ISFE_Node_Coomsumerism_SeedGerm</nodeDef><forceLevel>True</forceLevel></li>
+		  <li><nodeDef>ISFE_Node_Coomsumerism_SeedPurchase</nodeDef></li>
                 </requiredNodes>
               </li>
               <li>
@@ -51,9 +51,9 @@ This extension is useful to specifically define the following:
                 <forcePoints>True</forcePoints>
                 <points>5</points>
                 <requiredNodes>
-                  <li><nodeDef>ISFE_Node_Coomsumerism_SeedFound</nodeDef><forceHediff>False</forceHediff><forceSkill>False</forceSkill></li>
-                  <li><nodeDef>ISFE_Node_Coomsumerism_SeedPlanting</nodeDef><forceHediff>False</forceHediff><forceSkill>False</forceSkill></li>
-                  <li><nodeDef>ISFE_Node_Coomsumerism_SeedGerm</nodeDef><forceHediff>False</forceHediff><forceSkill>False</forceSkill></li>
+                  <li><nodeDef>ISFE_Node_Coomsumerism_SeedFound</nodeDef></li>
+                  <li><nodeDef>ISFE_Node_Coomsumerism_SeedPlanting</nodeDef></li>
+                  <li><nodeDef>ISFE_Node_Coomsumerism_SeedGerm</nodeDef><forceLevel>True</forceLevel></li>
                 </requiredNodes>
               </li>
             </schemaMappings>

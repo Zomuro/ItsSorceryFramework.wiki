@@ -23,7 +23,19 @@ Lastly, SorceryDefs must use the statDefs that were defined as the energy units 
 		<Ability_Duration>120</Ability_Duration>
 	</statBases>
 ```
-With the addition of Biotech, abilities can be used automatically by pawns if they fulfill certain conditions. Sorceries (which are based on abilities) should be autocastable by pawns, following a similar method with gene-based abilities.
+
+## Autocasting
+
+<p align="center">
+  <img width="768" src="https://imgur.com/y9dYMKA.png">
+</p>
+
+With the addition of Biotech, abilities can be used automatically by pawns if they fulfill certain conditions. Sorceries (which are based on abilities) should be autocastable by pawns, following a similar method with gene-based abilities (ensuring that abilities have aiCanUse = true & cooldownTicksRange set on the XML side). See sample code and Biotech abilities for examples.
+
+```XML
+	<aiCanUse>true</aiCanUse>
+	<cooldownTicksRange>300</cooldownTicksRange>
+```
 
 ## Examples
 ```XML
@@ -36,6 +48,8 @@ With the addition of Biotech, abilities can be used automatically by pawns if th
 		<level>1</level>
 		<!--<iconPath>UI/Sorceries/hea</iconPath>-->
 		<warmupSound>ISFE_TomeFlip</warmupSound>
+		<aiCanUse>true</aiCanUse>
+		<cooldownTicksRange>300</cooldownTicksRange>
 		
 		<statBases>
 			<ISFE_Brainpower>25</ISFE_Brainpower>
@@ -50,20 +64,14 @@ With the addition of Biotech, abilities can be used automatically by pawns if th
 			<requireLineOfSight>True</requireLineOfSight>
 			<warmupTime>0.5</warmupTime>
 			<targetParams>
-				<canTargetBuildings>False</canTargetBuildings>
-				<canTargetAnimals>False</canTargetAnimals>
-				<thingCategory>Item</thingCategory>
-				<mapObjectTargetsMustBeAutoAttackable>False</mapObjectTargetsMustBeAutoAttackable>
+				<canTargetLocations>true</canTargetLocations>
 			</targetParams>
 		</verbProperties>
 		
 		<comps>
-			<li Class = "CompProperties_AbilityGiveHediff">
-				<compClass>CompAbilityEffect_GiveHediff</compClass>
-				<hediffDef>GutWorms</hediffDef>
-				<durationMultiplier>ResearchSpeed</durationMultiplier>
-				<psychic>false</psychic>
-				<applicableToMechs>False</applicableToMechs>
+			<li Class="CompProperties_AbilityFireSpew">
+				<range>7.9</range>
+				<lineWidthEnd>3</lineWidthEnd>
 			</li>
 			<li Class="CompProperties_AbilityFleckOnTarget">
 				<fleckDef>PsycastPsychicEffect</fleckDef>
@@ -79,6 +87,8 @@ With the addition of Biotech, abilities can be used automatically by pawns if th
 		<level>1</level>
 		<!--<iconPath>UI/Sorceries/hea</iconPath>-->
 		<warmupSound>ISFE_TomeFlip</warmupSound>
+		<aiCanUse>true</aiCanUse>
+		<cooldownTicksRange>300</cooldownTicksRange>
 		
 		<statBases>
 			<ISFE_SorceryStat_Coomsumerism_Stamina>10</ISFE_SorceryStat_Coomsumerism_Stamina>
@@ -120,6 +130,8 @@ With the addition of Biotech, abilities can be used automatically by pawns if th
 		<level>1</level>
 		<!--<iconPath>UI/Sorceries/hea</iconPath>-->
 		<warmupSound>ISFE_TomeFlip</warmupSound>
+		<aiCanUse>true</aiCanUse>
+		<cooldownTicksRange>300</cooldownTicksRange>
 		
 		<statBases>
 			<ISFE_SorceryStat_SinExcorcism_Sin>10</ISFE_SorceryStat_SinExcorcism_Sin>

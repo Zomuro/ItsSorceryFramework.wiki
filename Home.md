@@ -24,8 +24,33 @@ These modular magic systems are then stored in a List within a pawn's Pawn_Sorce
 
 ## In-Game Appearance
 
-Pawns do not start with magic systems, but can begin to learn them. When they pick up their first SorcerySchema, they will have a "Schema" interactive tab. Clicking on this will show all the magic systems a pawns has, which can be looked through via a "page" system.
+<p align="center">
+  <img width="512" src="https://i.imgur.com/XdXKW32.png">
+</p>
 
-This ITab will allow players to see all their magic systems and their energy levels. If a player is curious about some of the stats of their magic system, they can always click on the information button.
+Pawns do not start with magic systems, but can begin to learn them. When they pick up their first SorcerySchema, they will have a "Schema" interactive tab. Clicking on this will show all the magic systems a pawns has, which can be looked through via a "page" system. This allows them to quick gather energy-related information about their system, along with access to settings on the ITab for each SorcerySchema include:
+* Setting a system to the favorites (star)
+* Toggling the pause/play button to prevent the game simulating a "turn-based" system
+* Toggling the check mark to allow the pawn to use more than a safe amount of energy.
 
-What if they want a summary of the magic system, or if they want to view the swanky abilities/passives they can gain? Never fear, the LearningTracker button is here!
+<p align="center">
+  <img width="512" src="https://i.imgur.com/wa0UbgP.png">
+</p>
+
+This ITab will allow players to see all their magic systems and their energy levels. 
+
+<p align="center">
+  <img width="512" src="https://i.imgur.com/ojwwvE1.png">
+</p>
+
+If a player is curious about some of the stats of their magic system, they can always click on the information button.
+
+<p align="center">
+  <img width="1024" src="https://i.imgur.com/jZfV9Nx.png">
+</p>
+
+<p align="center">
+  <img width="1024" src="https://i.imgur.com/4gvAsfw.png">
+</p>
+
+What if they want a summary of the magic system, or if they want to view the swanky abilities/passives they can gain? Never fear, the LearningTracker button is here (page icon)!

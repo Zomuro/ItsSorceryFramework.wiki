@@ -84,6 +84,15 @@ Int used to define how many prerequisite researches must be completed before all
 ```XML
 	<prereqResearchModeMin>1</prereqResearchModeMin>
 ```
+
+#### prereqLevel
+
+Int used to set the minimum level a pawn should be in a SorcerySchema to complete the node. Default value = 0; does not take effect if < 1.
+
+```XML
+	<prereqLevel>4</prereqLevel>
+```
+
 #### prereqsStats
 
 List of NodeStatReqs that must be completed for node completion. Each NodeStatReqs is composed of a list of StatModifiers and a LearningNodeStatPrereqMode, which includes the following:
@@ -496,6 +505,7 @@ Only the capMod offset currently works.
 		<prereqs>
 			<li>ISFE_Node_Coomsumerism_SeedPlanting</li>
 		</prereqs>
+		<prereqLevel>4</prereqLevel>
 		
 		<statOffsets>
 			<NegotiationAbility>0.05</NegotiationAbility>

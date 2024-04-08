@@ -1,8 +1,12 @@
+## Summary
+
 It's Sorcery! is a framework that provides the building blocks for modders to define their magic systems in XML. It also provides a foundation for them to expand upon the framework and make their own custom magic systems via C#.
 
 This wiki is intended to guide new users through the basics of the framework by showcasing the XML required to build a full magic system (SorcerySchema). It is broken down into various sections to provide a baseline understanding of the system, and has examples on how to code it properly.
 
 For users that want to see how this framework can be used in an example mod, [look no further](https://github.com/Zomuro/ItsSorceryExample).
+
+**WARNING - the information within this wiki is outdated. There have been significant changes to the way that EnergyTrackers are built and the design of UI elements.**
 
 ## Core Components
 

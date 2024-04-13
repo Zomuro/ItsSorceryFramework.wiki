@@ -16,6 +16,15 @@
 
 [EnergyTrackerDef](https://github.com/Zomuro/ItsSorceryFramework/wiki/EnergyTrackerDef)
 
+EnergyTracker 
+
+EnergyTracker Comps
+* [OnTick](https://github.com/Zomuro/ItsSorceryFramework/wiki/EnergyTracker_RPG)
+* [OnConsume](https://github.com/Zomuro/ItsSorceryFramework/wiki/EnergyTracker_RPGTurnBased)
+* [OnDamage](https://github.com/Zomuro/ItsSorceryFramework/wiki/EnergyTracker_Inverted)
+* [OnDamaged](https://github.com/Zomuro/ItsSorceryFramework/wiki/EnergyTracker_InvertedTurnBased)
+* [OnKill](https://github.com/Zomuro/ItsSorceryFramework/wiki/EnergyTracker_Vancian)
+
 EnergyTracker Classes
 * [RPG](https://github.com/Zomuro/ItsSorceryFramework/wiki/EnergyTracker_RPG)
 * [RPGTurnbased](https://github.com/Zomuro/ItsSorceryFramework/wiki/EnergyTracker_RPGTurnBased)

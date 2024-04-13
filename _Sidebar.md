@@ -20,7 +20,7 @@ EnergyTracker
 
 EnergyTrackerCompProperties
 * [PerTick](https://github.com/Zomuro/ItsSorceryFramework/wiki/EnergyTrackerCompProperties_PerTick)
-* [OnConsume]()
+* [OnConsume](https://github.com/Zomuro/ItsSorceryFramework/wiki/EnergyTrackerCompProperties_OnConsume)
 * [DamageBase](https://github.com/Zomuro/ItsSorceryFramework/wiki/EnergyTrackerCompProperties_DamageBase)
 * [OnKill]()
 

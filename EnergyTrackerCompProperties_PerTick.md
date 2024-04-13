@@ -1,5 +1,5 @@
 ## Summary
-This EnergyTrackerComp handles energy changes over time. The gain over time is defined by a StatDef, and can be further modified when in an overcharge of deficit zone.
+This EnergyTrackerCompProperties handles energy changes over time. The gain over time is defined by a StatDef, and can be further modified when in an overcharge of deficit zone.
 
 ## Fields
 #### energyRecoveryStatDef

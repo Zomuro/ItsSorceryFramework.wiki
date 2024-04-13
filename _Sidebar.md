@@ -20,10 +20,10 @@ EnergyTracker
 
 EnergyTrackerCompProperties
 * [PerTick](https://github.com/Zomuro/ItsSorceryFramework/wiki/EnergyTrackerCompProperties_PerTick)
-* [OnConsume](https://github.com/Zomuro/ItsSorceryFramework/wiki/EnergyTracker_RPGTurnBased)
-* [OnDamage](https://github.com/Zomuro/ItsSorceryFramework/wiki/EnergyTracker_Inverted)
-* [OnDamaged](https://github.com/Zomuro/ItsSorceryFramework/wiki/EnergyTracker_InvertedTurnBased)
-* [OnKill](https://github.com/Zomuro/ItsSorceryFramework/wiki/EnergyTracker_Vancian)
+* [OnConsume]()
+* [OnDamage]()
+* [OnDamaged]()
+* [OnKill]()
 
 EnergyTracker Classes
 * [RPG](https://github.com/Zomuro/ItsSorceryFramework/wiki/EnergyTracker_RPG)

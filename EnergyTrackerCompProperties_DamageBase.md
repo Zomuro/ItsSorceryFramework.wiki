@@ -1,7 +1,7 @@
 ## Summary
 This EnergyTrackerCompProperties handles energy changes as a result of dealing or recieving damage. 
 
-The gain over time is defined by the damage amount multiplied by a StatDef's value.
+The change in energy is defined by the damage amount multiplied by a StatDef's value.
 
 ## Fields
 #### compClass 

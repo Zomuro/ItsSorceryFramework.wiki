@@ -8,12 +8,9 @@ This specific LearningTracker is designed to serve as a summary page of all the 
 
 ## Example
 ```XML
-<Defs>
 	<ItsSorceryFramework.LearningTrackerDef ParentName = "LearningTrackerProgress">
 		<learningTrackerClass>ItsSorceryFramework.LearningTracker_Progress</learningTrackerClass>
-		<defName>ISFE_LearningTrackerProgress_Logos</defName>
-		<label>learning progress</label>
-		<bgPath>UI/LearningTracker/Logos</bgPath>
+		<defName>ISFE_Logos_LearningTrackerProgress</defName>
+		<label>Summary</label>
 	</ItsSorceryFramework.LearningTrackerDef>
-</Defs>
 ```

@@ -24,37 +24,46 @@ The framework enables magic systems to be somewhat modular, using three core com
 * A list of LearningTrackers, which handles the question “How will a pawn learn Sorceries and other magical components of a system?” This can emulate aspects such as purchasing passives to differing magic types and even proficiency.
 * A ProgressTracker, which is used for magic system progression. When you think of experience, stat gains on leveling up, etc., you want a ProgressTracker.
 
-These modular magic systems are then stored in a List within a pawn's Pawn_SorcerySchemaTracker, which is linked to a special comp present in all pawns. They can also be linked to a Sorcery, a new Ability class.
+These modular magic systems are then stored in a List within a pawn's Pawn_SorcerySchemaTracker, which is linked to a special comp present in all human pawns. They can also be linked to a Sorcery, a new Ability class.
 
 ## In-Game Appearance
 
 <p align="center">
-  <img width="512" src="https://i.imgur.com/XdXKW32.png">
+  <img width="512" src="https://imgur.com/7wevINr.png">
 </p>
 
-Pawns do not start with magic systems, but can begin to learn them. When they pick up their first SorcerySchema, they will have a "Schema" interactive tab. Clicking on this will show all the magic systems a pawns has, which can be looked through via a "page" system. This allows them to quick gather energy-related information about their system, along with access to settings on the ITab for each SorcerySchema include:
-* Setting a system to the favorites (star)
-* Toggling the pause/play button to prevent the game simulating a "turn-based" system
-* Toggling the check mark to allow the pawn to use more than a safe amount of energy.
+Pawns do not start with magic systems, but can begin to learn them. When they pick up their first SorcerySchema, they will have a "Schema" interactive tab. Clicking on this will show all the magic systems a pawns has, which can be looked through via a "page" system. This ITab will allow players to see all of their magic systems and their energy levels. 
 
 <p align="center">
-  <img width="512" src="https://i.imgur.com/wa0UbgP.png">
+  <img width="512" src="https://imgur.com/aY2PdYv.png">
 </p>
 
-This ITab will allow players to see all their magic systems and their energy levels. 
+This also allows them to quickly gather energy-related information about their system, along with access to settings on the ITab for each SorcerySchema such as:
+* Favoriting a magic system (star)
+* Allow the pawn to use more than a safe amount of energy (check mark).
 
 <p align="center">
-  <img width="512" src="https://i.imgur.com/ojwwvE1.png">
+  <img width="512" src="https://imgur.com/hMD7HBF.png">
 </p>
 
-If a player is curious about some of the stats of their magic system, they can always click on the information button.
+If a player is curious about some of the stats of their magic system, they can always click on the information button, which will show them a general summary of the system's energy.
 
 <p align="center">
-  <img width="1024" src="https://i.imgur.com/jZfV9Nx.png">
+  <img width="512" src="https://imgur.com/xaHWq2d.png">
 </p>
 
 <p align="center">
-  <img width="1024" src="https://i.imgur.com/4gvAsfw.png">
+  <img width="512" src="https://imgur.com/aRHIc2U.png">
 </p>
 
-What if they want a summary of the magic system, or if they want to view the swanky abilities/passives they can gain? Never fear, the LearningTracker button is here (page icon)!
+Alternatively, they can hover over the bars themselves to get an idea of the energy "range".
+
+<p align="center">
+  <img width="1024" src="https://imgur.com/JsFdLMs.png">
+</p>
+
+<p align="center">
+  <img width="1024" src="https://imgur.com/j1Wbkt3.png">
+</p>
+
+What if they want a summary of the magic system, or if they want to view the swanky abilities/passives they can gain? Never fear, the LearningTracker button (book) is here!

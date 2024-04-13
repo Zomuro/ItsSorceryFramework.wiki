@@ -27,7 +27,7 @@ A true or false value that determines if the EnergyTracker is inverted or not. I
 By default, inverse is set to false.
 
 ```XML
-	<inverse>False</inverse>
+	<inverse>false</inverse>
 ```
 
 #### energyMaxStatDef

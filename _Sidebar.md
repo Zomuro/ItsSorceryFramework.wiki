@@ -16,8 +16,6 @@
 
 [EnergyTrackerDef](https://github.com/Zomuro/ItsSorceryFramework/wiki/EnergyTrackerDef)
 
-EnergyTracker 
-
 EnergyTrackerCompProperties
 * [PerTick](https://github.com/Zomuro/ItsSorceryFramework/wiki/EnergyTrackerCompProperties_PerTick)
 * [OnConsume](https://github.com/Zomuro/ItsSorceryFramework/wiki/EnergyTrackerCompProperties_OnConsume)

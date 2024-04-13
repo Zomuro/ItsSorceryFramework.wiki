@@ -6,8 +6,6 @@ This wiki is intended to guide new users through the basics of the framework by 
 
 For users that want to see how this framework can be used in an example mod, [look no further](https://github.com/Zomuro/ItsSorceryExample).
 
-**WARNING - the information within this wiki is outdated. There have been significant changes to the way that EnergyTrackers are built and the design of UI elements.**
-
 ## Core Components
 
 ```XML Property List

@@ -22,16 +22,7 @@ EnergyTrackerCompProperties
 * [PerTick](https://github.com/Zomuro/ItsSorceryFramework/wiki/EnergyTrackerCompProperties_PerTick)
 * [OnConsume](https://github.com/Zomuro/ItsSorceryFramework/wiki/EnergyTrackerCompProperties_OnConsume)
 * [DamageBase](https://github.com/Zomuro/ItsSorceryFramework/wiki/EnergyTrackerCompProperties_DamageBase)
-* [OnKill]()
-
-EnergyTracker Classes
-* [RPG](https://github.com/Zomuro/ItsSorceryFramework/wiki/EnergyTracker_RPG)
-* [RPGTurnbased](https://github.com/Zomuro/ItsSorceryFramework/wiki/EnergyTracker_RPGTurnBased)
-* [Inverted](https://github.com/Zomuro/ItsSorceryFramework/wiki/EnergyTracker_Inverted)
-* [InvertedTurnbased](https://github.com/Zomuro/ItsSorceryFramework/wiki/EnergyTracker_InvertedTurnBased)
-* [Vancian](https://github.com/Zomuro/ItsSorceryFramework/wiki/EnergyTracker_Vancian)
-* [Vancian_Lifetime](https://github.com/Zomuro/ItsSorceryFramework/wiki/EnergyTracker_VancianLifetime)
-* [Consumable](https://github.com/Zomuro/ItsSorceryFramework/wiki/EnergyTracker_Consumable)
+* [OnKill](https://github.com/Zomuro/ItsSorceryFramework/wiki/EnergyTrackerCompProperties_OnKill)
 
 # LearningTracker :books:
 

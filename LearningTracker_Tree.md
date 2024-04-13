@@ -2,13 +2,19 @@
 
 This specific LearningTracker allows creators to build a skill tree, providing players an avenue for giving pawns passives, abilities, and hediffs.
 
+The LearningTrackerDef should be used within a node's def to link the two together.
+
 ## Example
 ```XML
-<Defs>
 	<ItsSorceryFramework.LearningTrackerDef ParentName = "LearningTrackerTree">
 		<learningTrackerClass>ItsSorceryFramework.LearningTracker_Tree</learningTrackerClass>
-		<defName>ISFE_LearningTrackerTree_Logos</defName>
+		<defName>ISFE_Logos_LearningTrackerTree</defName>
 		<label>First Studies</label>
 	</ItsSorceryFramework.LearningTrackerDef>
-</Defs>
+	
+	<ItsSorceryFramework.LearningTrackerDef ParentName = "LearningTrackerTree">
+		<learningTrackerClass>ItsSorceryFramework.LearningTracker_Tree</learningTrackerClass>
+		<defName>ISFE_Logos_LearningTrackerTree_Two</defName>
+		<label>Experimentation</label>
+	</ItsSorceryFramework.LearningTrackerDef>
 ```

@@ -1,3 +1,7 @@
+<p align="center">
+  <img width="512" src="https://i.imgur.com/aRHIc2U.png">
+</p>
+
 ## Summary
 The EnergyTrackerDef is used to define what "resource" is used to cast an ability. To aid in this, there are a variety of fields used. Below is a quick summary of all the fields.
 

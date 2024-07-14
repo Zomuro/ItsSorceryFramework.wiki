@@ -17,7 +17,7 @@ Boolean that sets if the LearningTracker will be hidden. Only applies to Learnin
 Locked LearningTrackers can be unlocked by three avenues provided by the framework (see the relevant pages for more info):
 1. Via a completed skill tree node.
 2. Through a ProgressLevelModifier.
-3. With the use of an item with a properly defined CompProperties_LearningTreeItem.
+3. With the use of an item with a properly defined CompProperties_LearningTreeItem and CompProperties_UseLearningTree.
 
 ```XML
 <defaultLocked>true</defaultLocked>

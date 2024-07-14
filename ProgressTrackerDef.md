@@ -9,9 +9,9 @@ A SorcerySchema’s ProgressTracker handles the question “How will a pawn leve
 Used to set the type of ProgressTracker the def defines. Currently, this is only the ProgressTracker_RPG class.
 
 #### progressHediff
-HediffDef of the Hediff linked to the SorcerySchema. The stat and capability modifiers are applied to this Hediff, and it serves as a way to quickly view the magic system AND the progress to the next level.
+HediffDef of the Hediff linked to the SorcerySchema. The stat and capability modifiers are applied to this Hediff, and it serves as a way to quickly view the magic system's benefits.
 
-Additionally, the HediffDef defines the starting level of the magic system, the minimum level, and the maximum level. The hediff class should also be of Hediff_ProgressLevel.
+The hediff class should also be of Hediff_ProgressLevel.
 
 ```XML
 <HediffDef ParentName="ProgressTrackerHediffBase"> 
@@ -19,13 +19,12 @@ Additionally, the HediffDef defines the starting level of the magic system, the 
 	<hediffClass>ItsSorceryFramework.Hediff_ProgressLevel</hediffClass>
 	<label>Logic Gate</label>
 	<defaultLabelColor>(0.8,0.8,0.8)</defaultLabelColor> <!-- gray color -->
-	<description>The gate to a user's knowledge, where all that can and must be known passes through. 
-		Abandon your irrationality here, for only pure truth may pass... and only truth may be transmuted into power.</description>
+	<description>The gate to a user's knowledge, where all that can and must be known passes through. Abandon your irrationality here, for only pure truth may pass... and only truth may be transmuted into power.</description>
 	<initialSeverity>1</initialSeverity> <!-- Severity is bound to level of implant -->
 	<minSeverity>0</minSeverity>
-	<maxSeverity>20</maxSeverity>
 	<countsAsAddedPartOrImplant>false</countsAsAddedPartOrImplant>
-	<stages/>
+	<stages>	
+	</stages>
 </HediffDef>
 ```
 
@@ -76,6 +75,13 @@ List of ProgressLevelLabels (a level and a string) to define custom labels at pa
 	<li><level>20</level><label>great exorcist</label></li>
 	<li><level>30</level><label>grand exorcist</label></li>
 </levelLabels>
+```
+
+#### levelRange
+IntRange that defines the lower and upper bounds of the level.
+
+```XML
+<levelRange>1~20</levelRange>
 ```
 
 #### levelFactors
@@ -150,13 +156,17 @@ List of ProgressEXPTagDefs that defines how a pawn can level up through the Prog
 
 ## Example
 ```XML
-<Defs>
-	<ItsSorceryFramework.ProgressTrackerDef ParentName = "ProgressTrackerBase">
-		<progressTrackerClass>ItsSorceryFramework.ProgressTracker_RPG</progressTrackerClass>
-		<defName>ISFE_ProgressTrackerRPG_Logos</defName>
+	<ItsSorceryFramework.ProgressTrackerDef ParentName = "ProgressTrackerLevelBase">
+		<progressTrackerClass>ItsSorceryFramework.ProgressTracker_Level</progressTrackerClass>
+		<defName>ISFE_ProgressTracker_Logos</defName>
 		<label>Logic System</label>
+		<bgPath>UI/ProgressTracker/ISFE_Logos_Banner</bgPath>
 		
+		<progressLevelUpKey>ISFE_Logos_LevelUp</progressLevelUpKey>
+		<progressLevelUpDescKey>ISFE_Logos_LevelUpMessage</progressLevelUpDescKey>
+		<skillPointLabelKey>ISFE_Logos_SkillPointLabel</skillPointLabelKey>
 		<progressHediff>ISFE_ProgressTrackerRPG_Hediff_Logos</progressHediff>
+		<levelRange>1~20</levelRange>
 		<levelFactors>
 			<li>
 				<level>1</level>
@@ -175,6 +185,30 @@ List of ProgressEXPTagDefs that defines how a pawn can level up through the Prog
 						<offset>0.2</offset>
 					</li>
 				</capMods>
+				<optionChoices>2</optionChoices>
+				<options>
+					<li>
+						<label>Speed</label>
+						<description>The quicker your legs, the quicker the mind.</description>
+						<statOffsets>
+							<MoveSpeed>0.25</MoveSpeed>
+						</statOffsets>
+					</li>
+					<li>
+						<label>Wit</label>
+						<description>Clever men and women do much more with the same amount of knowledge.</description>
+						<statOffsets>
+							<GlobalLearningFactor>0.1</GlobalLearningFactor>
+						</statOffsets>
+					</li>
+					<li>
+						<label>Focus</label>
+						<description>Steady towards the goal- that's how progress is really made.</description>
+						<statOffsets>
+							<PainShockThreshold>-0.05</PainShockThreshold>
+						</statOffsets>
+					</li>
+				</options>
 			</li>
 			<li>
 				<level>5</level>
@@ -221,6 +255,7 @@ List of ProgressEXPTagDefs that defines how a pawn can level up through the Prog
 			<li>ISFE_Logos_EXPTag_OnDamage</li>
 			<li>ISFE_Logos_EXPTag_OnDamaged</li>
 			<li>ISFE_Logos_EXPTag_OnSkillEXP</li>
+			<li>ISFE_Logos_EXPTag_UseItem</li>
 		</expTags>
 	</ItsSorceryFramework.ProgressTrackerDef>
 	
@@ -232,10 +267,8 @@ List of ProgressEXPTagDefs that defines how a pawn can level up through the Prog
 		<description>The gate to a user's knowledge, where all that can and must be known passes through. Abandon your irrationality here, for only pure truth may pass... and only truth may be transmuted into power.</description>
 		<initialSeverity>1</initialSeverity> <!-- Severity is bound to level of implant -->
 		<minSeverity>0</minSeverity>
-		<maxSeverity>20</maxSeverity>
 		<countsAsAddedPartOrImplant>false</countsAsAddedPartOrImplant>
 		<stages>	
 		</stages>
 	</HediffDef>
-</Defs>
 ```

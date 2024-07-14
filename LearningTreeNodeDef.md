@@ -246,6 +246,16 @@ Only the capMod offset currently works.
 	</capMods>
 ```
 
+#### unlocks
+List of LearningTrackerDefs; when this node is completed, it will unlock the defined LearningTrackers if they are locked.
+```XML
+	<unlocks>
+		<li>ISFE_Logos_LearningTrackerTree_Two</li>
+	</unlocks>
+```
+
+
+
 ## Example(s)
 ```XML
 	<ItsSorceryFramework.LearningTreeNodeDef ParentName = "LearningTreeNodeBase">
@@ -293,6 +303,10 @@ Only the capMod offset currently works.
 				</skillReqs>
 			</li>
 		</prereqsSkills>
+		
+		<unlocks>
+			<li>ISFE_Logos_LearningTrackerTree_Two</li>
+		</unlocks>
 		
 		<coordX>1</coordX>
 		<coordY>0</coordY>

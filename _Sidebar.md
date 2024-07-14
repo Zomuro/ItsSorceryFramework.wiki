@@ -72,4 +72,4 @@ ThingComps
 
 [Debug Tools](Debug-Tools)
 
-[Mod Settings](ModSettings)
+[Mod Settings](Mod-Settings)

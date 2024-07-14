@@ -1,3 +1,7 @@
+<p align="center">
+  <img width="512" src="https://i.imgur.com/JsFdLMs.png">
+</p>
+
 ## Summary
 
 ProgressTrackerDefs allow the player to define how pawns level up, and the benefits they gain by doing so.

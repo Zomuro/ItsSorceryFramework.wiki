@@ -6,8 +6,6 @@ This wiki is intended to guide new users through the basics of the framework by 
 
 For users that want to see how this framework can be used in an example mod, [look no further](https://github.com/Zomuro/ItsSorceryExample).
 
-WARNING! THIS WIKI IS CURRENTLY OUT OF DATE.
-
 ## Core Components
 
 ```XML Property List

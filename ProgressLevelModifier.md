@@ -125,6 +125,15 @@ Sets the number of options a player can select from when leveling up. If the val
 <optionChoices>2</optionChoices>
 ```
 
+#### specialUnlocks
+List of LearningTrackerDefs that specifies what LearningTrackers are unlocked when this modifier takes effect.
+
+```XML
+<specialUnlocks>
+	<li>ISFE_Coomsumerism_CoomerBasics</li>
+</specialUnlocks>
+```
+
 #### pointGain
 Defines the amount of skill points gained/lost. Default value = 1.
 
@@ -132,7 +141,7 @@ Defines the amount of skill points gained/lost. Default value = 1.
 <pointGain>1</pointGain>
 ```
 
-## Example
+## Examples
 ```XML
 <levelFactors>
 	<li>
@@ -184,6 +193,97 @@ Defines the amount of skill points gained/lost. Default value = 1.
 				<offset>1</offset>
 			</li>
 		</capMods>
+	</li>
+</levelSpecifics>
+```
+
+```XML
+<levelFactors>
+	<li>
+		<level>1</level>
+		<capMods>
+			<li>
+				<capacity>Manipulation</capacity>
+				<offset>0.1</offset>
+			</li>
+		</capMods>
+	</li>
+	<li>
+		<level>3</level>
+		<capMods>
+			<li>
+				<capacity>Manipulation</capacity>
+				<offset>0.2</offset>
+			</li>
+		</capMods>
+	</li>
+</levelFactors>
+<levelSpecifics>
+	<li>
+		<level>2</level>
+		<specialUnlocks>
+			<li>ISFE_Coomsumerism_CoomerBasics</li>
+		</specialUnlocks>
+		<hediffAdd>
+			<li>
+				<hediffDef>ISFE_Coomsumerism_CoomerPleasure</hediffDef>
+				<severity>0.3</severity>
+			</li>
+		</hediffAdd>
+	</li>
+	<li>
+		<level>3</level>
+		<optionChoices>3</optionChoices>
+		<options>
+			<li>
+				<label>Be like cream</label>
+				<description>Clotting and thick, be as light as whipped cream.</description>
+				<statOffsets>
+					<MoveSpeed>0.25</MoveSpeed>
+				</statOffsets>
+				<hediffAdjust>
+					<li>
+						<hediffDef>ISFE_Coomsumerism_CoomerPleasure</hediffDef>
+						<severity>0.15</severity>
+					</li>
+				</hediffAdjust>
+			</li>
+			<li>
+				<label>Be like milk</label>
+				<description>Be fluid, be adaptive and flexible in thought.</description>
+				<statOffsets>
+					<GlobalLearningFactor>0.1</GlobalLearningFactor>
+				</statOffsets>
+				<hediffAdjust>
+					<li>
+						<hediffDef>ISFE_Coomsumerism_CoomerPleasure</hediffDef>
+						<severity>0.3</severity>
+					</li>
+				</hediffAdjust>
+			</li>
+			<li>
+				<label>Be like butter</label>
+				<description>Slick and solid, let pain slide off of you.</description>
+				<statOffsets>
+					<PainShockThreshold>-0.05</PainShockThreshold>
+				</statOffsets>
+			</li>
+		</options>
+	</li>
+	<li>
+		<level>5</level>
+		<capMods>
+			<li>
+				<capacity>Manipulation</capacity>
+				<offset>1</offset>
+			</li>
+		</capMods>
+		<hediffAdjust>
+			<li>
+				<hediffDef>ISFE_Coomsumerism_CoomerPleasure</hediffDef>
+				<severity>0.3</severity>
+			</li>
+		</hediffAdjust>
 	</li>
 </levelSpecifics>
 ```

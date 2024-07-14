@@ -1,3 +1,7 @@
+<p align="center">
+  <img width="1024" src="https://imgur.com/1U1b0Tk.png">
+</p>
+
 ## Summary
 
 This specific LearningTracker is designed to serve as a summary page of all the LearningTrackers, interfacing with the magic system's ProgressTracker to display crucial information about the magic system. This includes the following:

@@ -1,3 +1,7 @@
+<p align="center">
+  <img width="512" src="https://i.imgur.com/qRWbaBe.png">
+</p>
+
 ## Summary
 
 As noted before, SorcerySchemaDefs are constructed with three primary components:

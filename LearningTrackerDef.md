@@ -12,7 +12,12 @@ Used to set the type of LearningTracker the def defines. There are two base opti
 Used to set what image is used in a LearningTracker_Progress.
 
 #### defaultLocked
-Boolean that sets if the LearningTracker will be hidden. Only applies to LearningTrakcers that are of class LearningTracker_Tree.
+Boolean that sets if the LearningTracker will be hidden. Only applies to LearningTrackers that are of class LearningTracker_Tree.
+
+Locked LearningTrackers can be unlocked by three avenues provided by the framework (see the relevant pages for more info):
+1. Via a completed skill tree node.
+2. Through a ProgressLevelModifier.
+3. With the use of an item with a properly defined CompProperties_LearningTreeItem.
 
 ```XML
 <defaultLocked>true</defaultLocked>

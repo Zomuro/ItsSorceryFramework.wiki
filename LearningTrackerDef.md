@@ -11,14 +11,36 @@ Used to set the type of LearningTracker the def defines. There are two base opti
 #### bgPath
 Used to set what image is used in a LearningTracker_Progress.
 
+#### defaultLocked
+Boolean that sets if the LearningTracker will be hidden. Only applies to LearningTrakcers that are of class LearningTracker_Tree.
+
+```XML
+<defaultLocked>true</defaultLocked>
+```
+
+#### lockedLabel
+String shown when a LearningTracker is locked.
+
+```XML
+<lockedLabel>Unknown</lockedLabel>
+```
+
+#### unlockTip
+String shown explaining how to unlock a LearningTracker.
+	
+```XML
+<unlockTip>Learn about this skill tree through a certain item, or by completing First Studies.</unlockTip>
+```	
+
 ## Example
 ```XML
-<Defs>
-	<ItsSorceryFramework.LearningTrackerDef ParentName = "LearningTrackerProgress">
-		<learningTrackerClass>ItsSorceryFramework.LearningTracker_Progress</learningTrackerClass>
-		<defName>ISFE_LearningTrackerProgress_Sin</defName>
-		<label>sin summary</label>
-		<bgPath>UI/LearningTracker/SinExorcism</bgPath>
+	<ItsSorceryFramework.LearningTrackerDef ParentName = "LearningTrackerTree">
+		<learningTrackerClass>ItsSorceryFramework.LearningTracker_Tree</learningTrackerClass>
+		<defName>ISFE_Logos_LearningTrackerTree_Two</defName>
+		<label>Experimentation</label>
+		
+		<defaultLocked>true</defaultLocked>
+		<lockedLabel>Unknown</lockedLabel>
+		<unlockTip>Learn about this skill tree through a certain item, or by completing First Studies.</unlockTip>
 	</ItsSorceryFramework.LearningTrackerDef>
-</Defs>
 ```

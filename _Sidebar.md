@@ -70,6 +70,6 @@ ThingComps
 * [CompProperties_SchemaItem](CompProperties_SchemaItem)
 * [CompProperties_UseEffectSchema](CompProperties_UseEffectSchema)
 
-[Debug Tools](DebugTools)
+[Debug Tools](Debug-Tools)
 
 [Mod Settings](ModSettings)

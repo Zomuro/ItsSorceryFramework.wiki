@@ -71,5 +71,3 @@ ThingComps
 * [CompProperties_UseEffectSchema](CompProperties_UseEffectSchema)
 
 [Debug Tools](Debug-Tools)
-
-[Mod Settings](Mod-Settings)

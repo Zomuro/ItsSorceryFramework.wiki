@@ -63,3 +63,9 @@ Mod Extensions
 
 * [ModExtension_PawnGenSchemaSet](ModExtension_PawnGenSchemaSet)
 * [ModExtension_SchemaAddition](ModExtension_SchemaAddition)
+
+ThingComps
+* [CompProperties_LearningTreeItem](CompProperties_LearningTreeItem)
+* [CompProperties_UseLearningTree](CompProperties_UseLearningTree)
+* [CompProperties_SchemaItem](CompProperties_SchemaItem)
+* [CompProperties_UseEffectSchema](CompProperties_UseEffectSchema)

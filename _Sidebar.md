@@ -69,9 +69,11 @@ Mod Extensions
 * [ModExtension_SchemaAddition](ModExtension_SchemaAddition)
 
 ThingComps
+* [CompProperties_SchemaItem](CompProperties_SchemaItem)
+* [CompProperties_UseEffectSchema](CompProperties_UseEffectSchema)
 * [CompProperties_LearningTreeItem](CompProperties_LearningTreeItem)
 * [CompProperties_UseLearningTree](CompProperties_UseLearningTree)
-* [CompProperties_SchemaItem](CompProperties_SchemaItem)
+* [CompProperties_ClassChoiceItem](CompProperties_ClassChoiceItem)
 * [CompProperties_UseEffectSchema](CompProperties_UseEffectSchema)
 
 [Debug Tools](Debug-Tools)

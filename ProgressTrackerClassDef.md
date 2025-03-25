@@ -2,6 +2,10 @@
 
 ProgressTrackerClassDefs allow the player to define how pawns level up, and the benefits they gain by doing so by belonging to a specific class. They also contain the requirements for changing into said class (given the opportunity) as well as any other classes it may be connected to.
 
+## General
+#### progressTrackerDef
+ProgressTrackerDef that this ProgressTrackerClassDef is linked to.
+
 ## Leveling
 #### baseEXP
 Used to set up the experience required for each level, defined by the equation y = baseExp * scaling ^ (level - 1).

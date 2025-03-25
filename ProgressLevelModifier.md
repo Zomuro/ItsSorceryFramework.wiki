@@ -15,6 +15,13 @@ Int used either like minSeverity in HediffStages or as a requirement.
 <level>1</level>
 ```
 
+#### pointGain
+Defines the amount of skill points gained/lost. Default value = 1.
+
+```XML
+<pointGain>1</pointGain>
+```
+
 #### statOffsets
 List of StatModifiers that offsets the associated stat.
 ```XML
@@ -89,6 +96,7 @@ Used to remove all Hediffs with matching HediffDefs.
 </hediffRemove>
 ```
 
+## Options
 #### options
 Provides the ability to choose from a set of bonuses. Similar to ProgressLevelModifier in structure.
 
@@ -125,6 +133,7 @@ Sets the number of options a player can select from when leveling up. If the val
 <optionChoices>2</optionChoices>
 ```
 
+## LearningTrackers
 #### specialUnlocks
 List of LearningTrackerDefs that specifies what LearningTrackers are unlocked when this modifier takes effect.
 
@@ -134,6 +143,7 @@ List of LearningTrackerDefs that specifies what LearningTrackers are unlocked wh
 </specialUnlocks>
 ```
 
+## Classes
 #### specialClasses
 List of ProgressLinkedClassMaps that specify what class change opportunities are given to the pawn. These class opportunities only work within ProgressTrackeClassDef's levelSpecifics.
 
@@ -152,13 +162,6 @@ List of ProgressLinkedClassMaps that specify what class change opportunities are
 						<removePostClassChange>True</removePostClassChange>
 					</li>
 				</specialClasses>
-```
-
-#### pointGain
-Defines the amount of skill points gained/lost. Default value = 1.
-
-```XML
-<pointGain>1</pointGain>
 ```
 
 ## Examples

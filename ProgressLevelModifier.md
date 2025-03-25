@@ -7,6 +7,11 @@ Note that the values in here are applied differently depending on the following 
 
 In terms of structure, there are a lot of similarities between ProgressLevelModifiers and LearningTreeNodeDefs.
 
+## N.B.
+With v1.1.5's introduction of the ProgressDiffLog, leveling up enables the ProgressTracker to track stat/capacity modifier, hediff adjustments, and ability gain/removal at each level. Certain aspects can cause a discrepancy between expected results from the difference log and the actual results on the pawn:
+* Comps that adjust the severity of a hediff or remove it after a time can cause unexpected and inconsistent behavior.
+* Duplicate ability addition/removals can lead to inaccuracies in a pawn's set of abilities.
+
 ## General
 #### level
 Int used either like minSeverity in HediffStages or as a requirement.

@@ -1,8 +1,6 @@
 ## Summary
 
-This CompProperties adds a class change opportunity to the specified SorcerySchema's ProgressTracker.
-
-This ProgressLinkedClassMapping must be within the current ProgressTrackerClassDef's linked class mappings.
+This CompProperties controls adding a class change opportunity to the specified SorcerySchema's ProgressTracker.
 
 ## Examples
 ```XML

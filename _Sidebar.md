@@ -38,6 +38,8 @@ LearningTracker Classes
 
 [ProgressLevelModifier](https://github.com/Zomuro/ItsSorceryFramework/wiki/ProgressLevelModifier)
 
+[ProgressTrackerClassDef](https://github.com/Zomuro/ItsSorceryFramework/wiki/ProgressTrackerClassDef)
+
 ProgressTracker Classes
 * [Level](https://github.com/Zomuro/ItsSorceryFramework/wiki/ProgressTracker_Level)
 

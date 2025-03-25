@@ -1,5 +1,3 @@
-# WARNING - NOT UP TO DATE
-
 ## Summary
 
 It's Sorcery! is a framework that provides the building blocks for modders to define their magic systems in XML. It also provides a foundation for them to expand upon the framework and make their own custom magic systems via C#.

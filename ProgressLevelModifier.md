@@ -134,6 +134,26 @@ List of LearningTrackerDefs that specifies what LearningTrackers are unlocked wh
 </specialUnlocks>
 ```
 
+#### specialClasses
+List of ProgressLinkedClassMaps that specify what class change opportunities are given to the pawn. These class opportunities only work within ProgressTrackeClassDef's levelSpecifics.
+
+```XML
+				<specialClasses>
+					<li>
+						<classDef>ISFE_Coomsumerism_Class_Adherent</classDef>
+						<levelReset>False</levelReset>
+						<benefitReset>False</benefitReset>
+						<removePostClassChange>True</removePostClassChange>
+					</li>
+					<li>
+						<classDef>ISFE_Coomsumerism_Class_Apostate</classDef>
+						<levelReset>False</levelReset>
+						<benefitReset>False</benefitReset>
+						<removePostClassChange>True</removePostClassChange>
+					</li>
+				</specialClasses>
+```
+
 #### pointGain
 Defines the amount of skill points gained/lost. Default value = 1.
 

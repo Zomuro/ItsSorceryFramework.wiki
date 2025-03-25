@@ -54,112 +54,17 @@ By default, this key is "ISF_SkillPointLabel".
 ```XML
 <ISF_SkillPointLabel>skill point(s)</ISF_SkillPointLabel>
 ```
-
-## Leveling
-#### baseEXP
-Used to set up the experience required for each level, defined by the equation y = baseExp * scaling ^ (level - 1).
-
-By default this value is 100.
-
-#### scaling
-Used to set up the experience required for each level, defined by the equation y = baseExp * scaling ^ (level - 1).
-
-By default this value is 1.1.
-
-#### maxEXP
-Unused.
-
-#### levelLabels
-List of ProgressLevelLabels (a level and a string) to define custom labels at particular level brackets.
+## Class
+#### baseClass
+The ProgressTrackerClassDef that a pawn will be given by default, if not specified when gaining the SorcerySchema.
 
 ```XML
-<levelLabels>
-	<li><level>1</level><label>exorcist</label></li>
-	<li><level>10</level><label>high exorcist</label></li>		
-	<li><level>20</level><label>great exorcist</label></li>
-	<li><level>30</level><label>grand exorcist</label></li>
-</levelLabels>
-```
-
-#### levelRange
-IntRange that defines the lower and upper bounds of the level.
-
-```XML
-<levelRange>1~20</levelRange>
-```
-
-#### levelFactors
-List of ProgressLevelModifier to define what bonuses a pawn gains from a magic system. The levelFactor with the highest level that evenly divides the next level is used to determine the bonus when leveling up. 
-
-If the next level is 5 and you have two levelFactors, one with level 1 and the other at level 5, the levelFactor with level 5 will be used. At level 6, the levelFactor with level 1 will be used.
-
-See the page on ProgressLevelModifier for more specifics.
-
-```XML
-<levelFactors>
-	<li>
-		<level>5</level>
-		<capMods>
-			<li>
-				<capacity>Manipulation</capacity>
-				<offset>0.2</offset>
-			</li>
-		</capMods>
-		<statOffsets>
-			<PsychicSensitivity>1</PsychicSensitivity>
-		</statOffsets>
-	</li>
-</levelFactors>
-```
-
-#### levelSpecifics
-List of ProgressLevelModifier to define what bonuses a pawn gains from a magic system when they reach a particular level. 
-
-See the page on ProgressLevelModifier for more specifics.
-
-```XML
-<levelSpecifics>
-	<li>
-		<level>10</level>
-		<capMods>
-			<li>
-				<capacity>Consciousness</capacity>
-				<offset>0.5</offset>
-			</li>
-		</capMods>
-	</li>
-	<li>
-		<level>20</level>
-		<capMods>
-			<li>
-				<capacity>Consciousness</capacity>
-				<offset>1</offset>
-			</li>
-		</capMods>
-	</li>
-</levelSpecifics>
-```
-
-#### expTags
-List of ProgressEXPTagDefs that defines how a pawn can level up through the ProgressTracker. The base worker classes are as below:
-
-<div align="center">
-
-| CastEnergyCost | DuringJob | OnDamage | OnDamaged | OnKill | OnSkillEXP | Passive | UseItem |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-</div>
-
-```XML
-<expTags>
-	<li>ISFE_Logos_EXPTag_CastEnergyCost</li>
-	<li>ISFE_Logos_EXPTag_OnDamage</li>
-	<li>ISFE_Logos_EXPTag_OnDamaged</li>
-	<li>ISFE_Logos_EXPTag_OnSkillEXP</li>
-</expTags>
+<baseClass>ISFE_Logos_Class_Scientist</baseClass>
 ```
 
 ## Example
 ```XML
+	<!-- Example 1: Logos Experimentia -->
 	<ItsSorceryFramework.ProgressTrackerDef ParentName = "ProgressTrackerLevelBase">
 		<progressTrackerClass>ItsSorceryFramework.ProgressTracker_Level</progressTrackerClass>
 		<defName>ISFE_ProgressTracker_Logos</defName>
@@ -169,98 +74,9 @@ List of ProgressEXPTagDefs that defines how a pawn can level up through the Prog
 		<progressLevelUpKey>ISFE_Logos_LevelUp</progressLevelUpKey>
 		<progressLevelUpDescKey>ISFE_Logos_LevelUpMessage</progressLevelUpDescKey>
 		<skillPointLabelKey>ISFE_Logos_SkillPointLabel</skillPointLabelKey>
+		
 		<progressHediff>ISFE_ProgressTrackerRPG_Hediff_Logos</progressHediff>
-		<levelRange>1~20</levelRange>
-		<levelFactors>
-			<li>
-				<level>1</level>
-				<capMods>
-					<li>
-						<capacity>Consciousness</capacity>
-						<offset>0.1</offset>
-					</li>
-				</capMods>
-			</li>
-			<li>
-				<level>3</level>
-				<capMods>
-					<li>
-						<capacity>Consciousness</capacity>
-						<offset>0.2</offset>
-					</li>
-				</capMods>
-				<optionChoices>2</optionChoices>
-				<options>
-					<li>
-						<label>Speed</label>
-						<description>The quicker your legs, the quicker the mind.</description>
-						<statOffsets>
-							<MoveSpeed>0.25</MoveSpeed>
-						</statOffsets>
-					</li>
-					<li>
-						<label>Wit</label>
-						<description>Clever men and women do much more with the same amount of knowledge.</description>
-						<statOffsets>
-							<GlobalLearningFactor>0.1</GlobalLearningFactor>
-						</statOffsets>
-					</li>
-					<li>
-						<label>Focus</label>
-						<description>Steady towards the goal- that's how progress is really made.</description>
-						<statOffsets>
-							<PainShockThreshold>-0.05</PainShockThreshold>
-						</statOffsets>
-					</li>
-				</options>
-			</li>
-			<li>
-				<level>5</level>
-				<statOffsets>
-					<MoveSpeed>0.5</MoveSpeed>
-				</statOffsets>
-				<capMods>
-					<li>
-						<capacity>Consciousness</capacity>
-						<offset>0.3</offset>
-					</li>
-				</capMods>
-			</li>
-		</levelFactors>
-		<levelSpecifics>
-			<li>
-				<level>10</level>
-				<capMods>
-					<li>
-						<capacity>Consciousness</capacity>
-						<offset>0.5</offset>
-					</li>
-				</capMods>
-			</li>
-			<li>
-				<level>20</level>
-				<capMods>
-					<li>
-						<capacity>Consciousness</capacity>
-						<offset>1</offset>
-					</li>
-				</capMods>
-			</li>
-		</levelSpecifics>
-		<levelLabels>
-			<li><level>1</level><label>initiate</label></li>
-			<li><level>5</level><label>seeker</label></li>		
-			<li><level>10</level><label>adjunct</label></li>
-			<li><level>15</level><label>professor</label></li>
-			<li><level>20</level><label>emeritus</label></li>
-		</levelLabels>
-		<expTags>
-			<li>ISFE_Logos_EXPTag_CastEnergyCost</li>
-			<li>ISFE_Logos_EXPTag_OnDamage</li>
-			<li>ISFE_Logos_EXPTag_OnDamaged</li>
-			<li>ISFE_Logos_EXPTag_OnSkillEXP</li>
-			<li>ISFE_Logos_EXPTag_UseItem</li>
-		</expTags>
+		<baseClass>ISFE_Logos_Class_Scientist</baseClass>
 	</ItsSorceryFramework.ProgressTrackerDef>
 	
 	<HediffDef ParentName="ProgressTrackerHediffBase"> 
@@ -274,5 +90,31 @@ List of ProgressEXPTagDefs that defines how a pawn can level up through the Prog
 		<countsAsAddedPartOrImplant>false</countsAsAddedPartOrImplant>
 		<stages>	
 		</stages>
+	</HediffDef>
+	
+	<!-- Example 2: Coomsumerism -->
+	<ItsSorceryFramework.ProgressTrackerDef ParentName = "ProgressTrackerLevelBase">
+		<progressTrackerClass>ItsSorceryFramework.ProgressTracker_Level</progressTrackerClass>
+		<defName>ISFE_ProgressTracker_Coomsumerism</defName>
+		<label>Coomer's Heart</label>
+		<progressLevelUpKey>ISFE_Coomsumerism_LevelUp</progressLevelUpKey>
+		<progressLevelUpDescKey>ISFE_Coomsumerism_LevelUpMessage</progressLevelUpDescKey>
+		<skillPointLabelKey>ISFE_Coomsumerism_SkillPointLabel</skillPointLabelKey>
+		<bgPath>UI/ProgressTracker/ISFE_Coomsumerism_Banner</bgPath>
+		
+		<progressHediff>ISFE_ProgressTrackerRPG_Hediff_Coomsumerism</progressHediff>
+		<baseClass>ISFE_Coomsumerism_Class_Acolyte</baseClass>
+	</ItsSorceryFramework.ProgressTrackerDef>
+	
+	<HediffDef ParentName="ProgressTrackerHediffBase"> 
+		<defName>ISFE_ProgressTrackerRPG_Hediff_Coomsumerism</defName>
+		<hediffClass>ItsSorceryFramework.Hediff_ProgressLevel</hediffClass>
+		<label>Coomer's Heart</label>
+		<defaultLabelColor>(1,1,1)</defaultLabelColor>
+		<description>The source of a coomsumer's powers of pleasure and consumption- a sloshing heart of milk that demands tribute.</description>
+		<initialSeverity>1</initialSeverity> <!-- Severity is bound to level of implant -->
+		<minSeverity>0</minSeverity>
+		<countsAsAddedPartOrImplant>false</countsAsAddedPartOrImplant>
+		<stages/>
 	</HediffDef>
 ```

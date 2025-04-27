@@ -6,17 +6,6 @@ ProgressTrackerClassDefs allow the player to define how pawns level up, and the 
 #### progressTrackerDef
 ProgressTrackerDef that this ProgressTrackerClassDef is linked to.
 
-## Leveling
-#### baseEXP
-Used to set up the experience required for each level, defined by the equation y = baseExp * scaling ^ (level - 1).
-
-By default this value is 100.
-
-#### scaling
-Used to set up the experience required for each level, defined by the equation y = baseExp * scaling ^ (level - 1).
-
-By default this value is 1.1.
-
 #### levelLabels
 List of ProgressLevelLabels (a level and a string) to define custom labels at particular level brackets.
 

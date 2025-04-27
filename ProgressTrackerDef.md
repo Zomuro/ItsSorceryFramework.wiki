@@ -54,6 +54,30 @@ By default, this key is "ISF_SkillPointLabel".
 ```XML
 <ISF_SkillPointLabel>skill point(s)</ISF_SkillPointLabel>
 ```
+
+## Leveling
+
+### equationType
+Enum to define what math equation is used to calculate xp. There are five equation types:
+- Constant (baseExp)
+- Linear (i.e. scaling * level + baseExp)
+- Polynomial (i.e. scaling a * level^2 + scaling b * level + baseExp)
+- Exponential (i.e. baseExp * scaling ^ level)
+- Power (i.e. baseExp * level ^ scaling)
+
+#### baseEXP
+Used to set up the experience required for each level. See equationType for how it is used.
+
+By default this value is 100.
+
+#### scaling
+Used to set up the experience required for each level, defined by the equation y = baseExp * scaling ^ (level - 1).
+
+By default this value is 1.1.
+
+#### powScalings
+Dictionary to define scalings at different powers (i.e x to the power of 2, y to the power of 3, etc).
+
 ## Class
 #### baseClass
 The ProgressTrackerClassDef that a pawn will be given by default, if not specified when gaining the SorcerySchema.

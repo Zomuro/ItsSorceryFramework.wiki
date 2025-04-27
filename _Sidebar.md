@@ -21,6 +21,7 @@ EnergyTrackerCompProperties
 * [OnConsume](https://github.com/Zomuro/ItsSorceryFramework/wiki/EnergyTrackerCompProperties_OnConsume)
 * [DamageBase](https://github.com/Zomuro/ItsSorceryFramework/wiki/EnergyTrackerCompProperties_DamageBase)
 * [OnKill](https://github.com/Zomuro/ItsSorceryFramework/wiki/EnergyTrackerCompProperties_OnKill)
+* [OnInteraction](EnergyTrackerCompProperties_OnInteraction)
 
 # LearningTracker :books:
 

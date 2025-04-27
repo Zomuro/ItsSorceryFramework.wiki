@@ -1,7 +1,7 @@
 ## Summary
 ProgressTrackers with this worker gain a fixed amount of experience per second.
 
-The experience per second is equal to fixedEXP.
+The experience per second is equal to fixedEXP * scalingStatDef value.
 
 ## Example
 ```XML

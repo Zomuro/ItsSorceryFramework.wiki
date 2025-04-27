@@ -58,6 +58,7 @@ ProgressEXPWorker Classes
 * [DuringJob](ProgressEXPWorker_DuringJob)
 * [OnKill](ProgressEXPWorker_OnKill)
 * [UseItem](ProgressEXPWorker_UseItem)
+* [OnQuestFinish](ProgressEXPWorker_OnQuestFinish)
 
 # Sorceries :fire:
 

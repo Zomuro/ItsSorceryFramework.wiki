@@ -1,7 +1,7 @@
 ## Summary
 ProgressTrackers with a tag carrying this worker can gain experience by receiving damage. The experience gained is defined by:
 
-EXP = incoming damage amount * scalingStatFactor.
+EXP = incoming damage amount * scalingStatDef value.
 
 If the ProgressEXPTagDef's damageDefs is empty, all damage types provide experience. Otherwise, only damage types in the tag provide experience.
 

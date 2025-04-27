@@ -65,18 +65,37 @@ Enum to define what math equation is used to calculate xp. There are five equati
 - Exponential (i.e. baseExp * scaling ^ level)
 - Power (i.e. baseExp * level ^ scaling)
 
+```XML
+		<equationType>Polynomial</equationType>
+```
+
 #### baseEXP
 Used to set up the experience required for each level. See equationType for how it is used.
 
 By default this value is 100.
 
+```XML
+		<baseEXP>100</baseEXP>
+```
+
 #### scaling
-Used to set up the experience required for each level, defined by the equation y = baseExp * scaling ^ (level - 1).
+Used to set up the experience required for each level. See equationType for how it is used.
 
 By default this value is 1.1.
 
+```XML
+		<scaling>1.2</scaling>
+```
+
 #### powScalings
 Dictionary to define scalings at different powers (i.e x to the power of 2, y to the power of 3, etc).
+
+```XML
+		<powScalings>
+			<li><key>1</key><value>-0.4</value></li>
+			<li><key>2</key><value>0.8</value></li>
+		</powScalings>
+```
 
 ## Class
 #### baseClass

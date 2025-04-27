@@ -30,41 +30,41 @@ Boolean determining if the node is not visible by default without its prerequisi
 
 ## Requirements
 
-#### prereqs
-List of LearningTreeNodeDefs that must be completed before the node itself can be done.
+#### prereqNodes
+List of LearningTreeNodeDefs that must be completed before completion.
 
 ```XML
-	<prereqs>
+	<prereqNodes>
 		<li>ISFE_Node_Coomsumerism_SeedGerm</li>
-	</prereqs>
+	</prereqNodes>
 ```
 
-#### prereqMode
+#### prereqNodeMode
 LearningNodePrereqMode used to determine how the prerequisite node system works.
 * All: all prerequisite nodes must be done.
 * Or: only one of the prerequisite nodes must be done.
 * Min: a minimum number of prerequisite nodes must be done.
 
 ```XML
-	<prereqMode>All</prereqMode>
+	<prereqNodeMode>All</prereqNodeMode>
 ```
 
-#### prereqModeMin
+#### prereqNodeModeMin
 
-Int used to define how many prerequisite nodes must be completed before allowing the node to be done.
+Int used to define how many prerequisite nodes must be completed before completion.
 
 ```XML
-	<prereqModeMin>1</prereqModeMin>
+	<prereqNodeModeMin>1</prereqNodeModeMin>
 ```
 
-#### prereqsResearch
-List of ResearchProjectDefs that must be completed before the node itself can be done.
+#### prereqResearch
+List of ResearchProjectDefs that must be completed before completion.
 
 
 ```XML
-	<prereqsResearch>
+	<prereqResearch>
 		<li>Brewing</li>
-	</prereqsResearch>
+	</prereqResearch>
 ```
 
 #### prereqResearchMode
@@ -79,23 +79,122 @@ LearningNodePrereqMode used to determine how the prerequisite research system wo
 
 #### prereqResearchModeMin
 
-Int used to define how many prerequisite researches must be completed before allowing the node to be done.
+Int used to define how many prerequisite researches must be completed before completion.
 
 ```XML
 	<prereqResearchModeMin>1</prereqResearchModeMin>
 ```
 
-#### prereqLevel
+#### prereqGenes
+List of GenesDefs that must be completed before the node itself can be done.
 
-Int used to set the minimum level a pawn should be in a SorcerySchema to complete the node. Default value = 0; does not take effect if < 1.
+
+```XML
+	<prereqGenes>
+		<li MayRequire="Ludeon.RimWorld.Biotech">NakedSpeed</li>
+	</prereqGenes>
+
+```
+
+#### prereqGeneModeMin
+LearningNodePrereqMode used to determine how the prerequisite gene system works.
+* All: all prerequisite genes must be present.
+* Or: only one of the prerequisite genes must be present.
+* Min: a minimum number of prerequisite genes must be present.
+
+```XML
+	<prereqGeneMode>Or</prereqGeneMode>
+```
+
+#### prereqGeneModeMin
+
+Int used to define how many prerequisite genes must be present before allowing completion.
+
+```XML
+	<prereqGeneModeMin>1</prereqGeneModeMin>
+```
+
+#### prereqTraits
+List of TraitRequirements that must be completed.
+
+
+```XML
+	<prereqTraits>
+		<Bloodlust/>
+		<Nerves>-2</Nerves>
+		<Neurotic>2</Neurotic>
+	</prereqTraits>
+```
+
+#### prereqTraitModeMin
+LearningNodePrereqMode used to determine how the prerequisite trait system works.
+* All: all prerequisite traits must be present.
+* Or: only one of the prerequisite traits must be present.
+* Min: a minimum number of prerequisite traits must be present.
+
+```XML
+	<prereqTraitMode>Min</prereqTraitMode>
+```
+
+#### prereqTraitModeMin
+
+Int used to define how many prerequisite traits must be present before allowing completion.
+
+```XML
+	<prereqTraitModeMin>2</prereqTraitModeMin>
+```
+
+#### prereqXenotype
+
+XenotypeDef that is required for completion.
+
+```XML
+	<prereqXenotype>Baseliner</prereqXenotype>
+```
+
+#### prereqAge
+
+Int used to set the level to be compared against for completion. Default value = 0.
 
 ```XML
 	<prereqLevel>4</prereqLevel>
 ```
 
-#### prereqsStats
+#### prereqLevelMode
 
-List of NodeStatReqs that must be completed for node completion. Each NodeStatReqs is composed of a list of StatModifiers and a LearningNodeStatPrereqMode, which includes the following:
+LearningNodeStatPrereqMode used to set how we compare a pawn’s current level vs the requirement. Default value = GreaterEqual.
+
+```XML
+	<prereqLevelMode>GreaterEqual</prereqLevelMode>
+```
+
+#### prereqAge
+
+Int used to set the age to be compared against for completion. Default value = 0.
+
+```XML
+	<prereqAge>50</prereqAge>
+```
+
+#### prereqAgeMode
+
+LearningNodeStatPrereqMode used to set how we compare a pawn’s current level vs the requirement. Default value = GreaterEqual.
+
+```XML
+	<prereqAgeMode>GreaterEqual</prereqAgeMode>
+```
+
+#### prereqCheckBioAge
+
+Bool that determines whether or not this age check references biological or chronological age.
+
+```XML
+	<prereqCheckBioAge>true</prereqCheckBioAge>
+```
+
+#### prereqStats
+
+List of NodeStatReqs that must be completed. Each NodeStatReqs is composed of a list of StatModifiers and a LearningNodeStatPrereqMode, which includes the following:
 * Equal
 * NotEqual
 * Lesser
@@ -104,7 +203,7 @@ List of NodeStatReqs that must be completed for node completion. Each NodeStatRe
 * GreaterEqual
 
 ```XML
-	<prereqsStats>
+	<prereqStats>
 		<li>
 			<mode>Greater</mode>
 			<statReqs>
@@ -117,12 +216,12 @@ List of NodeStatReqs that must be completed for node completion. Each NodeStatRe
 				<PsychicSensitivity>1.1</PsychicSensitivity>
 			</statReqs>
 		</li>
-	</prereqsStats>
+	</prereqStats>
 ```
 
-#### prereqsSkills
+#### prereqSkills
 
-List of NodeSkillReqs that must be completed for node completion. Each NodeSkillReqs is composed of a list of SkillLevels (a skillDef and a int level) and a LearningNodeStatPrereqMode, which includes the following:
+List of NodeSkillReqs that must be completed. Each NodeSkillReqs is composed of a list of SkillLevels (a skillDef and a int level) and a LearningNodeStatPrereqMode, which includes the following:
 * Equal
 * NotEqual
 * Lesser
@@ -131,23 +230,23 @@ List of NodeSkillReqs that must be completed for node completion. Each NodeSkill
 * GreaterEqual
 
 ```XML
-	<prereqsSkills>
+	<prereqSkills>
 		<li>
 			<mode>GreaterEqual</mode>
 			<skillReqs>
 				<li><skillDef>Intellectual</skillDef><level>3</level></li>
 			</skillReqs>
 		</li>
-	</prereqsSkills>
+	</prereqSkills>
 ```
 
-#### prereqsHediff
-List of NodeHediffProps that must be completed before the node itself can be done.
+#### prereqHediff
+List of NodeHediffProps that must be completed.
 
 ```XML
-	<prereqsHediff>
+	<prereqHediff>
 		<li><key>verysmort</key><value>2</value></li>
-	</prereqsHediff>
+	</prereqHediff>
 ```
 
 #### exclusiveNodes
@@ -264,14 +363,14 @@ List of LearningTrackerDefs; when this node is completed, it will unlock the def
 		<label>Birds and bees</label>
 		<description>The literal basics on being smart.</description>
 		
-		<prereqsSkills>
+		<prereqSkills>
 			<li>
 				<mode>GreaterEqual</mode>
 				<skillReqs>
 					<li><skillDef>Intellectual</skillDef><level>3</level></li>
 				</skillReqs>
 			</li>
-		</prereqsSkills>
+		</prereqSkills>
 		
 		<coordX>0</coordX>
 		<coordY>0</coordY>
@@ -284,25 +383,25 @@ List of LearningTrackerDefs; when this node is completed, it will unlock the def
 		<label>Mediocrity</label>
 		<description>Becoming average is incredibly difficult, you know? You need to be better than 50% of all the people in the world, straddling the 100 IQ line.</description>
 		
-		<prereqs>
+		<prereqNodes>
 			<li>ISFE_Node_Logos_BirdBees</li>
-		</prereqs>
-		<prereqsStats>
+		</prereqNodes>
+		<prereqStats>
 			<li>
 				<mode>LesserEqual</mode>
 				<statReqs>
 					<PsychicSensitivity>1.1</PsychicSensitivity>
 				</statReqs>
 			</li>
-		</prereqsStats>
-		<prereqsSkills>
+		</prereqStats>
+		<prereqSkills>
 			<li>
 				<mode>GreaterEqual</mode>
 				<skillReqs>
 					<li><skillDef>Intellectual</skillDef><level>4</level></li>
 				</skillReqs>
 			</li>
-		</prereqsSkills>
+		</prereqSkills>
 		
 		<unlocks>
 			<li>ISFE_Logos_LearningTrackerTree_Two</li>
@@ -323,9 +422,9 @@ List of LearningTrackerDefs; when this node is completed, it will unlock the def
 		<coordY>0</coordY>
 		<pointReq>1</pointReq>
 		
-		<prereqs>
+		<prereqNodes>
 			<li>ISFE_Node_Logos_BirdBees</li>
-		</prereqs>
+		</prereqNodes>
 		
 		<abilityGain>
 			<li>ISFE_Sorcery_Logos_Experiment</li>
@@ -346,9 +445,9 @@ List of LearningTrackerDefs; when this node is completed, it will unlock the def
 		<coordY>0</coordY>
 		<pointReq>3</pointReq>
 				
-		<prereqs>
+		<prereqNodes>
 			<li>ISFE_Node_Logos_Tools</li>
-		</prereqs>
+		</prereqNodes>
 		
 		<abilityGain>
 			<li>ISFE_Sorcery_Logos_Reasoning</li>
@@ -365,12 +464,19 @@ List of LearningTrackerDefs; when this node is completed, it will unlock the def
 		<coordY>1</coordY>
 		<pointReq>0</pointReq>
 				
-		<prereqs>
+		<prereqNodes>
 			<li>ISFE_Node_Logos_Design</li>
 			<li>ISFE_Node_Logos_Tools</li>
-		</prereqs>
-		<prereqMode>Min</prereqMode>
-		<prereqModeMin>1</prereqModeMin>
+		</prereqNodes>
+		<prereqNodeMode>Min</prereqNodeMode>
+		<prereqNodeModeMin>1</prereqNodeModeMin>
+		<prereqTraits>
+			<Bloodlust/>
+			<Nerves>-2</Nerves>
+			<Neurotic>2</Neurotic>
+		</prereqTraits>
+		<prereqTraitMode>Min</prereqTraitMode>
+		<prereqTraitModeMin>2</prereqTraitModeMin>
 		
 		<capMods>
 			<li>
@@ -398,9 +504,9 @@ List of LearningTrackerDefs; when this node is completed, it will unlock the def
 		<coordY>0</coordY>
 		<pointReq>2</pointReq>
 				
-		<prereqs>
+		<prereqNodes>
 			<li>ISFE_Node_Logos_Design</li>
-		</prereqs>
+		</prereqNodes>
 		<exclusiveNodes>
 			<li>ISFE_Node_Logos_Surrender</li>
 		</exclusiveNodes>
@@ -420,9 +526,9 @@ List of LearningTrackerDefs; when this node is completed, it will unlock the def
 		<coordY>0</coordY>
 		<pointReq>2</pointReq>
 				
-		<prereqs>
+		<prereqNodes>
 			<li>ISFE_Node_Logos_Refinement</li>
-		</prereqs>
+		</prereqNodes>
 		
 		<hediffAdjust>
 			<li><hediffDef>ISFE_EnhancedIntel</hediffDef><severity>3</severity></li>
@@ -439,12 +545,201 @@ List of LearningTrackerDefs; when this node is completed, it will unlock the def
 		<coordY>0</coordY>
 		<pointReq>2</pointReq>
 				
-		<prereqs>
+		<prereqNodes>
 			<li>ISFE_Node_Logos_Collection</li>
-		</prereqs>
+		</prereqNodes>
 		
 		<hediffAdjust>
 			<li><hediffDef>ISFE_EnhancedIntel</hediffDef><severity>3</severity></li>
 		</hediffAdjust>
+	</ItsSorceryFramework.LearningTreeNodeDef>
+
+	<ItsSorceryFramework.LearningTrackerDef ParentName = "LearningTrackerTree">
+		<learningTrackerClass>ItsSorceryFramework.LearningTracker_Tree</learningTrackerClass>
+		<defName>ISFE_Coomsumerism_CoomerBasics</defName>
+		<label>Coomer Basics</label>
+		
+		<defaultLocked>true</defaultLocked>
+		<lockedLabel>Unprepared</lockedLabel>
+		<unlockTip>Reach level 2 to unlock this skill tree.</unlockTip>
+	</ItsSorceryFramework.LearningTrackerDef>
+	
+	<ItsSorceryFramework.LearningTreeNodeDef ParentName = "LearningTreeNodeBase">
+		<learningTrackerDef>ISFE_Coomsumerism_CoomerBasics</learningTrackerDef>
+		<defName>ISFE_Node_Coomsumerism_SeedFound</defName>
+		<label>Seed foundation</label>
+		<description>A crash course on the miracle of life, and how you can bring it about.</description>
+		
+		<coordX>0</coordX>
+		<coordY>0</coordY>
+		<pointReq>1</pointReq>
+		<statOffsets>
+			<ISFE_Coomsumerism_CoomVirility>0.2</ISFE_Coomsumerism_CoomVirility>
+		</statOffsets>
+	</ItsSorceryFramework.LearningTreeNodeDef>
+	
+	<ItsSorceryFramework.LearningTreeNodeDef ParentName = "LearningTreeNodeBase">
+		<learningTrackerDef>ISFE_Coomsumerism_CoomerBasics</learningTrackerDef>
+		<defName>ISFE_Node_Coomsumerism_SeedPlanting</defName>
+		<label>Seeding techniques</label>
+		<description>A study on how to plant seeds deep into fertile soil, providing the best methods for fertilization for only $19.99 per month (additional conditions may apply).</description>
+		
+		<coordX>1</coordX>
+		<coordY>0</coordY>
+		<pointReq>1</pointReq>
+		
+		<prereqNodes>
+			<li>ISFE_Node_Coomsumerism_SeedFound</li>
+		</prereqNodes>
+		
+		<abilityGain>
+			<li>ISFE_Sorcery_Coomsumerism_Pleasure</li>
+		</abilityGain>
+	</ItsSorceryFramework.LearningTreeNodeDef>
+	
+	<ItsSorceryFramework.LearningTreeNodeDef ParentName = "LearningTreeNodeBase">
+		<learningTrackerDef>ISFE_Coomsumerism_CoomerBasics</learningTrackerDef>
+		<defName>ISFE_Node_Coomsumerism_SeedGerm</defName>
+		<label>Seed germination</label>
+		<description>A course on the tools of the trade needed to nurture the best possible seedling possible, including a catalog where you can learn to find a good bargain for sowing seeds.</description>
+		
+		<coordX>2</coordX>
+		<coordY>0</coordY>
+		<pointReq>1</pointReq>
+		
+		<prereqNodes>
+			<li>ISFE_Node_Coomsumerism_SeedPlanting</li>
+		</prereqNodes>
+		<prereqLevel>4</prereqLevel>
+		
+		<statOffsets>
+			<NegotiationAbility>0.05</NegotiationAbility>
+		</statOffsets>
+	</ItsSorceryFramework.LearningTreeNodeDef>
+	
+	<ItsSorceryFramework.LearningTreeNodeDef ParentName = "LearningTreeNodeBase">
+		<learningTrackerDef>ISFE_Coomsumerism_CoomerBasics</learningTrackerDef>
+		<defName>ISFE_Node_Coomsumerism_SeedPurchase</defName>
+		<label>Seed-o-coomics</label>
+		<description>The advanced course on learning how the seeding market works, allowing you to retire early to a life of pleasure.</description>
+		
+		<coordX>3</coordX>
+		<coordY>0</coordY>
+		<pointReq>2</pointReq>
+		
+		<prereqNodes>
+			<li>ISFE_Node_Coomsumerism_SeedGerm</li>
+		</prereqNodes>
+		
+		<statOffsets>
+			<NegotiationAbility>0.1</NegotiationAbility>
+		</statOffsets>
+	</ItsSorceryFramework.LearningTreeNodeDef>
+	
+	<ItsSorceryFramework.LearningTreeNodeDef ParentName = "LearningTreeNodeBase">
+		<learningTrackerDef>ISFE_Coomsumerism_CoomerBasics</learningTrackerDef>
+		<defName>ISFE_Node_Coomsumerism_PartyCondition</defName>
+		<label>Party conditioning</label>
+		<description>Training meant to provide the endurance required to work long and hard, through exccessive consumption. This includes learning how to waste conditioner on yourself, for a soft touch from even the hardest body parts.</description>
+		
+		<coordX>3</coordX>
+		<coordY>1</coordY>
+		<pointReq>2</pointReq>
+		
+		<prereqNodes>
+			<li>ISFE_Node_Coomsumerism_SeedGerm</li>
+		</prereqNodes>
+		<prereqResearch>
+			<li>Brewing</li>
+		</prereqResearch>
+		<prereqStats>
+			<li>
+				<mode>Greater</mode>
+				<statReqs>
+					<MoveSpeed>3</MoveSpeed>
+				</statReqs>
+			</li>
+		</prereqStats>
+		<prereqGenes>
+			<li MayRequire="Ludeon.RimWorld.Biotech">NakedSpeed</li>
+		</prereqGenes>
+		
+		<capMods>
+			<li>
+				<capacity>Manipulation</capacity>
+				<offset>0.25</offset>
+			</li>
+			<li>
+				<capacity>BloodPumping</capacity>
+				<offset>0.25</offset>
+			</li>
+		</capMods>
+	</ItsSorceryFramework.LearningTreeNodeDef>
+	
+	<ItsSorceryFramework.LearningTreeNodeDef ParentName = "LearningTreeNodeBase">
+		<learningTrackerDef>ISFE_Coomsumerism_CoomerBasics</learningTrackerDef>
+		<defName>ISFE_Node_Coomsumerism_OiledMuscles</defName>
+		<label>Oiled muscles</label>
+		<description>Training meant to provide increase strength and resilience. Nothing says beauty like a glistening body in the sun on a nice beach.</description>
+		
+		<coordX>3</coordX>
+		<coordY>2</coordY>
+		<pointReq>2</pointReq>
+		
+		<prereqNodes>
+			<li>ISFE_Node_Coomsumerism_SeedGerm</li>
+		</prereqNodes>
+		<exclusiveNodes>
+			<li>ISFE_Node_Coomsumerism_PartyCondition</li>
+		</exclusiveNodes>
+		<prereqXenotype MayRequire="Ludeon.RimWorld.Biotech">Baseliner</prereqXenotype>
+		<prereqAge>50</prereqAge>
+		<prereqCheckBioAge>True</prereqCheckBioAge>
+		<prereqAgeMode>LesserEqual</prereqAgeMode>
+		
+		<capMods>
+			<li>
+				<capacity>Manipulation</capacity>
+				<offset>0.30</offset>
+			</li>
+		</capMods>
+		<statFactors>
+			<IncomingDamageFactor>0.85</IncomingDamageFactor>
+		</statFactors>
+	</ItsSorceryFramework.LearningTreeNodeDef>
+	
+	<ItsSorceryFramework.LearningTreeNodeDef ParentName = "LearningTreeNodeBase">
+		<learningTrackerDef>ISFE_Coomsumerism_CoomerBasics</learningTrackerDef>
+		<defName>ISFE_Node_Coomsumerism_ExpandedDesires</defName>
+		<label>Desire expanded</label>
+		<description>Training meant to aid a practitioner with reflecting and refining their desires, while making him or her more desirable in turn. The greatest beauty only comes when a goal is aligned with a will.</description>
+		
+		<coordX>3</coordX>
+		<coordY>3</coordY>
+		<pointReq>2</pointReq>
+		
+		<prereqNodes>
+			<li>ISFE_Node_Coomsumerism_SeedGerm</li>
+		</prereqNodes>
+		<prereqResearch>
+			<li>PsychiteRefining</li>
+		</prereqResearch>
+		<prereqGenes>
+			<li MayRequire="Ludeon.RimWorld.Biotech">Libido_High</li>
+		</prereqGenes>
+		<exclusiveNodes>
+			<li>ISFE_Node_Coomsumerism_PartyCondition</li>
+			<li>ISFE_Node_Coomsumerism_OiledMuscles</li>
+		</exclusiveNodes>
+		
+		<capMods>
+			<li>
+				<capacity>Consciousness</capacity>
+				<offset>0.1</offset>
+			</li>
+		</capMods>
+		<statOffsets>
+			<PawnBeauty>1</PawnBeauty>
+		</statOffsets>
 	</ItsSorceryFramework.LearningTreeNodeDef>
 ```
